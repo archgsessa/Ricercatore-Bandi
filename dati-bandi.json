@@ -2456,7 +2456,7 @@
     ],
     "beneficiari": "Comuni non capoluogo fino a 29.999 abitanti; Unioni di Comuni fino a 49.999 abitanti (esclusi beneficiari di edizioni precedenti).",
     "importo": "Importo per questa edizione non confermato (edizione precedente: fino a 200.000 € con cofinanziamento locale minimo 20% — verificare sull'avviso ufficiale).",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 nov 2026",
     "giorni": 2,
@@ -2477,7 +2477,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-10-02"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "campania-qualita-architettura-qa26",
@@ -3715,7 +3715,7 @@
     ],
     "beneficiari": "Enti del terzo settore",
     "importo": "Non specificato (premio)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 novembre 2026",
     "giorni": 2,
@@ -3730,7 +3730,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Si tratta di un premio/riconoscimento più che di un bando a sportello: minore necessità di assistenza tecnica strutturata.",
-    "aggiornato_il": "2026-10-12"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "campania-autoimprenditorialita",
@@ -3799,7 +3799,7 @@
     ],
     "beneficiari": "Pubbliche amministrazioni, enti pubblici territoriali, università, enti di ricerca, istituti culturali pubblici, organizzazioni private senza scopo di lucro, fondazioni di partecipazione ed enti del Terzo settore con finalità culturali, educative, di ricerca o di valorizzazione del patrimonio.",
     "importo": "Dotazione complessiva 19.248.542,96 € (ripartita in tre aree geografiche); cofinanziamento minimo 10%",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 nov 2026",
     "giorni": 2,
@@ -3820,7 +3820,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-10-12"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "cn-incentivi-disabilita-under35",
@@ -3867,7 +3867,7 @@
     ],
     "beneficiari": "Enti del Terzo settore e soggetti pubblici lombardi (verificare requisiti specifici nell'avviso integrale, codice RLJ12026053845).",
     "importo": "Non specificato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 nov 2026",
     "giorni": 2,
@@ -3886,7 +3886,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-10-07"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "lombardia-proloco",
@@ -4120,7 +4120,7 @@
     ],
     "beneficiari": "Enti pubblici, associazioni e soggetti organizzatori di iniziative di interesse pubblico.",
     "importo": "Non specificato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 nov 2026",
     "giorni": 2,
@@ -4138,7 +4138,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Contributo per eventi/iniziative tramite patrocinio oneroso, non un classico bando progettuale: assistenza tecnica richiesta probabilmente minima.",
-    "aggiornato_il": "2026-10-07"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "basilicata-forum-giovani",
@@ -4510,7 +4510,7 @@
     ],
     "beneficiari": "Organizzazioni della società civile senza scopo di lucro (ETS, associazioni, fondazioni, ONG), costituite da almeno 2 anni, con sede in Italia o Senegal.",
     "importo": "10.000.000 € dotazione triennale; budget per progetto 50.000–170.000 €",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 nov 2026, ore 23:59",
     "giorni": 2,
@@ -4530,7 +4530,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-10-12"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "cariplo-housingsociale",
@@ -5698,7 +5698,7 @@
     ],
     "beneficiari": "Enti del Terzo Settore (ODV, APS, fondazioni) attivi nel territorio di Ascoli Piceno.",
     "importo": "Massimo 2.000 € per progetto",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "A sportello; prossima finestra 30/11/2026",
     "giorni": 2,
@@ -5714,7 +5714,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Importo troppo contenuto (max 2.000 €/progetto) perché un incarico di supporto tecnico-amministrativo sia economicamente proporzionato; incluso per completezza di monitoraggio.",
-    "aggiornato_il": "2026-10-20"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "campania-illuminazione-monumenti2026",
@@ -6672,7 +6672,7 @@
     ],
     "beneficiari": "Organismi Sportivi CONI, anche in raggruppamento con ETS/ASD/SSD/fondazioni/università/enti sanitari (ETS solo come partner, non capofila)",
     "importo": "Circa 2 milioni di euro (dato di stampa)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-28",
     "scadenza_testo": "dalle 15:00 del 28/10/2026 alle 12:00 del 28/11/2026",
     "giorni": 0,
@@ -6689,7 +6689,7 @@
     "ruolo": "partner_tecnico",
     "pertinenza_bassa": true,
     "nota_pertinenza": "ETS/associazioni partecipano solo come partner, il capofila deve essere un Organismo Sportivo CONI.",
-    "aggiornato_il": "2026-10-31"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "interno-messasicurezza2026-28",
@@ -7493,7 +7493,7 @@
     ],
     "beneficiari": "Enti e associazioni (requisiti non specificati in dettaglio sulla pagina)",
     "importo": "Non definito (riferimento: 2.201.506€ ricevuti nel 2025 dall'ente, non specifico del bando)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30 novembre 2026",
     "giorni": 2,
@@ -7510,7 +7510,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Bando religioso/generico senza indicazioni su opere o documentazione tecnica specifica.",
-    "aggiornato_il": "2026-11-03"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "progetti-transfrontalieri-alfabetizzazione-mediatica",
@@ -8277,7 +8277,7 @@
     ],
     "beneficiari": "Enti pubblici; Terzo settore (gestori di scuole dell'infanzia paritarie)",
     "importo": "Non specificato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "30/11/2026 23:59",
     "checklist": [],
@@ -8293,7 +8293,7 @@
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
     "giorni": 2,
-    "aggiornato_il": "2026-11-05"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "piemonte-adozione-internazionale-corsi-abc-2027-29",
@@ -9128,7 +9128,7 @@
     ],
     "beneficiari": "Comuni con popolazione fino a 5.000 abitanti",
     "importo": "Fino a 150.000 € per intervento — dotazione complessiva 10 milioni €",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-11-30",
     "scadenza_testo": "Istanze dalle ore 12:00 del 10/11/2026 alle ore 12:00 del 30/11/2026, tramite istanzedigitali.mit.gov.it",
     "giorni": 2,
@@ -9147,7 +9147,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-10"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "cosenza-parconazionalesila-turismo-terzaeta-disabili",
@@ -10131,9 +10131,9 @@
     "beneficiari": "Organismi professionali dello spettacolo dal vivo (associazioni/fondazioni/cooperative) con requisiti di accesso al FNSV",
     "importo": "Non indicato nell'estratto",
     "stato": "aperto",
-    "scadenza": null,
-    "scadenza_testo": "Modulistica attiva dal 15/11/2026 su DOS-Cultura; scadenza non indicata nell'estratto, verificare avviso integrale",
-    "giorni": null,
+    "scadenza": "2026-12-15",
+    "scadenza_testo": "dalle 09:00 del 15/11/2026 alle 23:59 del 15/12/2026",
+    "giorni": 14,
     "checklist": [
       "Verificare requisiti pregressi di accesso al FNSV",
       "Accedere a piattaforma DOS-Cultura"
@@ -10149,7 +10149,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Requisiti di accesso al FNSV tipicamente pregressi/strutturati; scarsa probabilità di coinvolgimento per associazioni locali senza storico FNSV.",
-    "aggiornato_il": "2026-11-28"
+    "aggiornato_il": "2026-12-01"
   },
   {
     "id": "mase-pelagos-partenariato2026-2028",
@@ -10495,5 +10495,510 @@
     "pertinenza_bassa": false,
     "nota_pertinenza": "Alta pertinenza: target esattamente i piccoli comuni, categoria tipica dei clienti dello studio, incluso il Comune sede dello studio stesso.",
     "aggiornato_il": "2026-11-28"
+  },
+  {
+    "id": "cariplo-transizioneincomune",
+    "titolo": "Transizione in Comune",
+    "ente": "Fondazione Cariplo",
+    "oggetto": "Bando a due fasi per sostenere progetti locali di transizione climatica equa, volti a ridurre la vulnerabilità socio-climatica delle comunità urbane più fragili. La Fase 1 consiste in un Servizio di Assistenza Tecnica fornito ai partenariati selezionati.",
+    "area_testo": "Lombardia (comuni capoluogo)",
+    "regioni": [
+      "Lombardia"
+    ],
+    "beneficiari": "Partenariati composti da Comuni capoluogo ed enti privati non profit (uno ambientale e uno sociale)",
+    "importo": "5.000.000 di euro complessivi; Fase 2: contributo massimo 2.000.000 € e non superiore al 60% dei costi totali di progetto",
+    "stato": "aperto",
+    "scadenza": "2027-03-16",
+    "scadenza_testo": "Fase 1 (Servizio di Assistenza Tecnica): 16/03/2027; Fase 2: 01/10/2027",
+    "giorni": null,
+    "checklist": [
+      "Partenariato tra Comune capoluogo ed enti privati non profit (ambientale + sociale)",
+      "Candidatura Fase 1 per il Servizio di Assistenza Tecnica"
+    ],
+    "note": "Bando particolarmente rilevante: la Fase 1 prevede esplicitamente un Servizio di Assistenza Tecnica fornito ai partenariati Comune/ETS selezionati.",
+    "fonte": "Fondazione Cariplo",
+    "link": "https://www.fondazionecariplo.it/bando/transizione-in-comune/",
+    "tag": [
+      "ambiente-sostenibilita",
+      "inclusione-sociale",
+      "poverta-marginalita"
+    ],
+    "punteggio": 5,
+    "ruolo": "assistenza_rup",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "campania-scabec-valorizzazioneculturale2026",
+    "titolo": "Avviso pubblico Regione Campania — Contributi per la valorizzazione culturale dei territori (Scabec)",
+    "ente": "Regione Campania / Scabec",
+    "oggetto": "Due linee di intervento: Linea A — eventi culturali nei luoghi fragili e inconsueti (aree interne, piccoli centri, periferie); Linea B — itinerari culturali innovativi, siti UNESCO e patrimonio artistico, aperta anche agli enti locali.",
+    "area_testo": "Campania",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Linea A: soggetti costituiti da almeno 2 anni attivi in ambito culturale/artistico/sociale/educativo/territoriale, anche in forma associata. Linea B: enti locali della Campania, associazioni culturali, fondazioni private non profit, enti ecclesiastici civilmente riconosciuti, enti gestori di patrimonio culturale religioso.",
+    "importo": "602.000 € complessivi (Linea A 302.000 €, Linea B 300.000 €); fino all'80% del costo ammissibile, max 60.000 € per progetto",
+    "stato": "aperto",
+    "scadenza": "2026-12-28",
+    "scadenza_testo": "28/12/2026 ore 12:00",
+    "giorni": 27,
+    "checklist": [
+      "Domanda via PEC a bandi641@pec.scabec.it",
+      "Formulari della linea prescelta (A1-A3 o B1-B3)",
+      "Firma digitale del legale rappresentante"
+    ],
+    "note": "Linea B aperta anche ai Comuni della Campania in partenariato con associazioni/fondazioni; attività progettuali dal 1/12/2026 al 30/6/2027.",
+    "fonte": "CSV Napoli / Regione Campania (Scabec)",
+    "link": "https://www.csvnapoli.it/avviso-pubblico-regione-campania-contributi-per-la-valorizzazione-culturale-dei-territori/",
+    "tag": [
+      "musica-cultura",
+      "turismo-eventi"
+    ],
+    "punteggio": 4,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cosenza-coprogettazione-ets-palqpe",
+    "titolo": "Comune di Cosenza — Avviso per percorso di co-progettazione con ETS (Piano Attuazione Locale Quota Povertà Estrema)",
+    "ente": "Comune di Cosenza (fondi Ministero della Cultura — PAL QPE 2020-2026)",
+    "oggetto": "Manifestazione di interesse per individuare un Ente del Terzo Settore (singolo o in raggruppamento) con cui avviare un percorso di co-progettazione per servizi di accoglienza notturna e Centro Servizi per la grave marginalità adulta/Stazione di Posta, nell'ambito del Piano di Attuazione Locale — Quota Povertà Estrema.",
+    "area_testo": "Comune di Cosenza (Calabria)",
+    "regioni": [
+      "Calabria"
+    ],
+    "beneficiari": "Enti del Terzo Settore, singoli o in raggruppamento",
+    "importo": "Non specificato nella sintesi dell'avviso",
+    "stato": "aperto",
+    "scadenza": "2026-12-15",
+    "scadenza_testo": "15/12/2026",
+    "giorni": 14,
+    "checklist": [
+      "Manifestazione di interesse ETS singolo o in raggruppamento",
+      "Proposta di co-progettazione per i servizi previsti dal PAL QPE"
+    ],
+    "note": "Percorso di co-progettazione Comune/ETS: possibile supporto nella redazione della manifestazione di interesse e della proposta progettuale.",
+    "fonte": "CSV Cosenza",
+    "link": "https://csvcosenza.it/bandi/comune-di-cosenza-avviso-percorso-di-co-progettazione/",
+    "tag": [
+      "poverta-marginalita",
+      "inclusione-sociale"
+    ],
+    "punteggio": 4,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "toscana-antifascismo-resistenza-2027-28",
+    "titolo": "Sostegno a progetti e iniziative per la tutela del patrimonio storico, politico e culturale dell'antifascismo e della Resistenza — Annualità 2027-2028",
+    "ente": "Regione Toscana",
+    "oggetto": "Finanziamento di progetti e iniziative per la tutela e valorizzazione del patrimonio storico, politico e culturale dell'antifascismo e della Resistenza (L.R. n. 38/2002), con attività di ricerca, raccolta, conservazione e messa a disposizione del pubblico della documentazione relativa al movimento di Liberazione in Toscana.",
+    "area_testo": "Toscana",
+    "regioni": [
+      "Toscana"
+    ],
+    "beneficiari": "Enti, associazioni, fondazioni e comitati che perseguono statutariamente le finalità della L.R. 38/2002 (es. Istituto Storico Toscano della Resistenza)",
+    "importo": "Non specificato nella sintesi dell'avviso",
+    "stato": "aperto",
+    "scadenza": "2027-01-31",
+    "scadenza_testo": "31/01/2027",
+    "giorni": null,
+    "checklist": [
+      "Proposta progettuale coerente con L.R. 38/2002",
+      "Documentazione sul partenariato e coinvolgimento scuole (premialità)"
+    ],
+    "note": "Premialità per progetti su ruolo delle donne nella Resistenza/Costituzione e sull'Ottantesimo anniversario della Costituzione.",
+    "fonte": "Regione Toscana — Bandi aperti",
+    "link": "https://www.regione.toscana.it/-/sostegno-a-progetti-e-iniziative-per-la-tutela-del-patrimonio-storico-politico-e-culturale-dell-antifascismo-e-della-resistenza",
+    "tag": [
+      "memoria-storica"
+    ],
+    "punteggio": 2,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Ambito molto specifico (memoria storica/Resistenza), ma beneficiari compatibili col profilo (associazioni, fondazioni, comitati).",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "csp-trasformazionigeopolitiche2027",
+    "titolo": "Bando per l'anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche",
+    "ente": "Fondazione Compagnia di San Paolo",
+    "oggetto": "Promuove la mobilitazione coordinata di competenze multidisciplinari e la costruzione di reti di collaborazione tra soggetti non profit italiani ed esteri (atenei, enti pubblici, centri di ricerca, think tank, organizzazioni internazionali, enti del terzo settore) per interpretare gli effetti locali dei cambiamenti geopolitici, demografici e tecnologici.",
+    "area_testo": "Piemonte, Liguria (competenza Compagnia di San Paolo)",
+    "regioni": [
+      "Piemonte",
+      "Liguria"
+    ],
+    "beneficiari": "Partenariati di 2-4 soggetti tra atenei, enti pubblici, centri di ricerca, think tank, organizzazioni internazionali, enti del terzo settore (enti pubblici/atenei/enti esteri non possono essere capofila)",
+    "importo": "Non specificato nella sintesi dell'avviso",
+    "stato": "aperto",
+    "scadenza": "2027-03-01",
+    "scadenza_testo": "01/03/2027",
+    "giorni": null,
+    "checklist": [
+      "Candidatura su piattaforma ROL",
+      "Partenariato di 2-4 soggetti con capofila non pubblico/non ateneo"
+    ],
+    "note": "Bando di taglio prevalentemente di ricerca/policy; ETS può essere capofila ma in consorzio con atenei/enti pubblici/think tank.",
+    "fonte": "Compagnia di San Paolo — Contributi",
+    "link": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "tag": [
+      "cooperazione-internazionale"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando di ricerca/policy per consorzi multi-soggetto (atenei, enti pubblici, ETS); non tipico supporto tecnico-documentale a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "basilicata-legamiverdi",
+    "titolo": "Avviso Pubblico #BasilicataLegamiVerdi",
+    "ente": "Regione Basilicata",
+    "oggetto": "Avviso pubblico regionale (dettagli beneficiari non estraibili dalla pagina, resa via JavaScript senza fetch statico; da verificare nel prossimo ciclo).",
+    "area_testo": "Basilicata",
+    "regioni": [
+      "Basilicata"
+    ],
+    "beneficiari": "Da verificare",
+    "importo": "370.000 €",
+    "stato": "aperto",
+    "scadenza": "2026-12-17",
+    "scadenza_testo": "dal 02/12/2026 ore 08:00 al 17/12/2026 ore 12:00",
+    "giorni": 16,
+    "checklist": [],
+    "note": "Dettagli completi (beneficiari, oggetto specifico) non estraibili dal portale CeBas in questo ciclo; verificare al prossimo passaggio.",
+    "fonte": "Portale Bandi Regione Basilicata (CeBas)",
+    "link": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilicatalegamiverdi/",
+    "tag": [
+      "ambiente-sostenibilita"
+    ],
+    "punteggio": 2,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Beneficiari e oggetto specifico non verificabili in questo ciclo (pagina di dettaglio renderizzata via JavaScript).",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "lombardia-levacivica-autofinanziata",
+    "titolo": "Leva Civica Lombarda volontaria autofinanziata (ai sensi della l.r. 16/2019)",
+    "ente": "Regione Lombardia",
+    "oggetto": "Strumento di supporto per la gestione della Leva Civica Lombarda volontaria in modalità autofinanziata.",
+    "area_testo": "Lombardia",
+    "regioni": [
+      "Lombardia"
+    ],
+    "beneficiari": "Enti iscritti all'Albo degli Enti di Leva civica volontaria regionale",
+    "importo": "Nessun finanziamento regionale (iniziativa autofinanziata)",
+    "stato": "aperto",
+    "scadenza": null,
+    "scadenza_testo": "",
+    "giorni": null,
+    "checklist": [],
+    "note": "Strumento amministrativo di gestione, non un bando di finanziamento.",
+    "fonte": "Regione Lombardia — Bandi Terzo Settore e Volontariato",
+    "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/politiche-sociali/terzo-settore-volontariato",
+    "tag": [
+      "servizio-civile"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Strumento amministrativo di registrazione/gestione, non un'opportunità di finanziamento.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "carilucca-fuoriluogo2027-territoriinscena",
+    "titolo": "Bando 2027 FUORILUOGO — Territori in scena",
+    "ente": "Fondazione Cassa di Risparmio di Lucca (Carilucca)",
+    "oggetto": "Progetti di spettacoli dal vivo (musica, teatro, danza, multidisciplinarietà) promossi da soggetti pubblici, nel quadro delle politiche di rigenerazione culturale e sviluppo territoriale, con attenzione a piccoli comuni e aree interne.",
+    "area_testo": "Provincia di Lucca (Toscana)",
+    "regioni": [
+      "Toscana"
+    ],
+    "beneficiari": "Soli soggetti pubblici: Comuni, Unioni di Comuni, Enti gestori di parchi regionali e locali, Conservatori di musica, Teatri di tradizione",
+    "importo": "Non specificato nella sintesi dell'avviso",
+    "stato": "aperto",
+    "scadenza": "2026-12-11",
+    "scadenza_testo": "dal 02/11/2026 al 11/12/2026",
+    "giorni": 10,
+    "checklist": [
+      "Domanda su Portale Richieste On Line (ROL)",
+      "Registrazione anagrafica con almeno 7 giorni di anticipo sulla scadenza"
+    ],
+    "note": "Beneficiari esclusivamente soggetti pubblici (Comuni in primis); non ammissibili iniziative culturali diverse dallo spettacolo dal vivo (vedi prossimi bandi CULT! e BAM!, pubblicazione prevista dic.2026-gen.2027).",
+    "fonte": "Fondazione Cassa di Risparmio di Lucca (Fondazione Carilucca) - Bandi",
+    "link": "https://www.fondazionecarilucca.it/bandi/bando-2027-fuoriluogo-territori-in-scena",
+    "tag": [
+      "musica-cultura",
+      "famiglia"
+    ],
+    "punteggio": 4,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-sportinclusione-giovanicrisiumanitarie",
+    "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
+    "ente": "Commissione europea - DG Istruzione, Cultura, Gioventù, Sport - EACEA",
+    "oggetto": "Progetto pilota per il benessere psicofisico, il superamento dei traumi e l'inserimento dei giovani colpiti da crisi umanitarie attraverso lo sport.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni attive nello sport e nell'inclusione giovanile",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-01-07",
+    "scadenza_testo": "07/01/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "giovani",
+      "diritti-umani-pace",
+      "sport"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (progetto pilota sport/gioventù/crisi umanitarie), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-partecipazionegiovani-1scad",
+    "titolo": "KA1 — Attività di partecipazione dei giovani (1^ scadenza)",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Attività di apprendimento informale che incoraggiano la partecipazione dei giovani alla vita democratica europea a livello locale, regionale, nazionale ed europeo.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni giovanili",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-11",
+    "scadenza_testo": "11/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "giovani"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità/partecipazione giovanile), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-mobilitagioventu-1scad",
+    "titolo": "KA1 — Mobilità nel settore della Gioventù (1^ scadenza)",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Mobilità in Europa per giovani e animatori giovanili per accrescere competenze e promuovere cittadinanza attiva e inclusione sociale.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni giovanili",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-11",
+    "scadenza_testo": "11/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "giovani"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità gioventù), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-discovereu-inclusione",
+    "titolo": "KA1 — DiscoverEU a favore dell'inclusione",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Viaggi brevi attraverso l'Europa per giovani con minori opportunità, singolarmente o in piccoli gruppi.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Giovani con minori opportunità, tramite organizzazioni giovanili",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-11",
+    "scadenza_testo": "11/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "giovani",
+      "inclusione-sociale"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ DiscoverEU), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-mobilitasport-personale",
+    "titolo": "KA1 — Mobilità del personale nel settore dello Sport",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Mobilità per il personale di organizzazioni sportive di base per migliorare competenze e qualifiche.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni sportive",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-11",
+    "scadenza_testo": "11/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "sport",
+      "giovani"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità personale sportivo), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-mobilita-formazioneprofessionale",
+    "titolo": "KA1 — Mobilità nel settore dell'Istruzione e Formazione professionale",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Mobilità per studenti, apprendisti, neodiplomati e personale della formazione professionale.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni di formazione professionale",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-18",
+    "scadenza_testo": "18/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "istruzione-formazione"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità formazione professionale), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-mobilita-educazioneadulti",
+    "titolo": "KA1 — Mobilità nel settore dell'Educazione degli Adulti",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Mobilità per discenti e personale nel campo dell'educazione degli adulti.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Organizzazioni attive nell'educazione degli adulti",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-18",
+    "scadenza_testo": "18/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "istruzione-formazione"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità educazione adulti), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka1-mobilita-scuola",
+    "titolo": "KA1 — Mobilità nel settore della Scuola",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Attività di mobilità per alunni e personale scolastico.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Scuole e altre organizzazioni attive nell'istruzione scolastica",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-02-18",
+    "scadenza_testo": "18/02/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "istruzione-formazione"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ mobilità scolastica), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cn-ka3-europeanyouthtogether",
+    "titolo": "KA3 — European Youth Together",
+    "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura (Erasmus+)",
+    "oggetto": "Reti di partenariati tra giovani di tutta Europa per scambi, formazione e progetti comuni.",
+    "area_testo": "Unione Europea",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Reti/organizzazioni giovanili",
+    "importo": "Non specificato",
+    "stato": "aperto",
+    "scadenza": "2027-03-02",
+    "scadenza_testo": "02/03/2027",
+    "giorni": null,
+    "checklist": [],
+    "note": "",
+    "fonte": "Infobandi CSVnet",
+    "link": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "tag": [
+      "giovani"
+    ],
+    "punteggio": 1,
+    "ruolo": "da_verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Bando generico UE (Erasmus+ reti giovanili), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
+    "aggiornato_il": "2026-12-01"
   }
 ]

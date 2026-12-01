@@ -1,62 +1,54 @@
 {
-  "ultima_verifica": "2026-11-28T12:10:00+00:00",
+  "ultima_verifica": "2026-12-01T07:20:00+00:00",
   "fonti_saltate": [
     {
       "fonte": "Portale Bandi DGCC (MiC)",
-      "motivo": "Fetch bloccato da robots.txt (robots_disallowed), coerente con il noto login wall SPID/CIE gia' segnalato in precedenza; non raggiungibile ne' via fetch statico ne' via browser anonimo."
+      "motivo": "Login wall SPID/CIE confermato anche in questo ciclo; non raggiungibile ne' via fetch statico ne' via browser anonimo."
+    },
+    {
+      "fonte": "Ministero del Turismo — Enti Territoriali",
+      "motivo": "Pagina renderizzata via JavaScript lato client; la navigazione browser non ha restituito l'elenco dei fondi/avvisi in questo ciclo (contenuto vuoto). Da riprovare con tecnica di estrazione diversa (es. lettura rete/API) in un prossimo ciclo."
+    },
+    {
+      "fonte": "GSE — Servizi per la PA",
+      "motivo": "Pagina hub senza elenco bandi/scadenze diretto; i contenuti utili sono in sottopagine/allegati PDF non esplorati per limiti di tempo in questo ciclo."
+    },
+    {
+      "fonte": "PNRR Istruzione — Avvisi",
+      "motivo": "Pagina con filtri JavaScript; l'elenco avvisi non si e' renderizzato nel testo estratto in questo ciclo, da riprovare con interazione sui filtri."
     }
   ],
   "nuovi": [
-    "lom-changethegame-sportinclusivo",
-    "interno-fondoprogettazione-entilocali-2027",
-    "sportsalute-rigenerazioni-fase3",
-    "mase-climatecitycontract-programma",
-    "mic-fnsv2027-progettispeciali",
-    "mase-pelagos-partenariato2026-2028",
-    "lombardia-gestione-volontari-levacivica",
-    "lombardia-forum-giovani-occupazione",
-    "lazio-rendicontazione-musei-ecomusei2025",
-    "piemonte-stampa-periodica-locale-lr18-2026",
-    "campania-valorizzazione-culturale-territori2026",
-    "cciaanapoli-sportello-comuni2026",
-    "cciaanapoli-associazionismo2026",
-    "cosenza-coprogettazione-pal-qpe2026",
-    "duemari-regionecalabria-iniziative2026",
-    "cosenza-cultura-piccoli-comuni-ed2-2026"
+    "cariplo-transizioneincomune",
+    "campania-scabec-valorizzazioneculturale2026",
+    "cosenza-coprogettazione-ets-palqpe",
+    "toscana-antifascismo-resistenza-2027-28",
+    "csp-trasformazionigeopolitiche2027",
+    "basilicata-legamiverdi",
+    "lombardia-levacivica-autofinanziata",
+    "carilucca-fuoriluogo2027-territoriinscena",
+    "cn-sportinclusione-giovanicrisiumanitarie",
+    "cn-ka1-partecipazionegiovani-1scad",
+    "cn-ka1-mobilitagioventu-1scad",
+    "cn-ka1-discovereu-inclusione",
+    "cn-ka1-mobilitasport-personale",
+    "cn-ka1-mobilita-formazioneprofessionale",
+    "cn-ka1-mobilita-educazioneadulti",
+    "cn-ka1-mobilita-scuola",
+    "cn-ka3-europeanyouthtogether"
   ],
   "chiusi": [
-    {
-      "id": "lazio-istituticulturali-ciclo2627",
-      "dal": "2026-11-25"
-    },
-    {
-      "id": "lazio-costruirefuturo-previdenziale-detenuti2026",
-      "dal": "2026-11-27"
-    },
-    {
-      "id": "toscana-puntidigitalifacili-runts2026",
-      "dal": "2026-11-26"
-    },
-    {
-      "id": "campania-ciclovie-manifestazione-interesse",
-      "dal": "2026-11-27"
-    },
-    {
-      "id": "regcampania-multinterventodonnevv2026",
-      "dal": "2026-11-27"
-    },
-    {
-      "id": "campania-contributi-progetti-ets-artt72-73",
-      "dal": "2026-10-22"
-    },
-    {
-      "id": "piemonte-violenza-assistita-minori-az5",
-      "dal": "2026-11-17"
-    },
-    {
-      "id": "piemonte-violenza-genere-scuole-az3",
-      "dal": "2026-11-17"
-    }
+    {"id": "anci-spazi-pubblici-under35-iv", "dal": "2026-11-30"},
+    {"id": "cn-premio-pignone-disabilita", "dal": "2026-11-30"},
+    {"id": "cn-8x1000straordinario-culturascienza", "dal": "2026-11-30"},
+    {"id": "lombardia-leva-civica-senior", "dal": "2026-11-30"},
+    {"id": "basilicata-patrocinio-oneroso", "dal": "2026-11-30"},
+    {"id": "axa-tacklingviolence-italiasenegal", "dal": "2026-11-30"},
+    {"id": "carisap-fondo-prossimita-ets2026", "dal": "2026-11-30"},
+    {"id": "sportsalute-losportevita", "dal": "2026-11-28"},
+    {"id": "otto-per-mille-induista-2026", "dal": "2026-11-30"},
+    {"id": "piemonte-scuole-infanzia-paritarie-2026-27", "dal": "2026-11-30"},
+    {"id": "mit-fondopiccolicomuni-strade2026", "dal": "2026-11-30"}
   ],
-  "note_ciclo": "Nono ciclo del task unificato (3 giorni dal ciclo precedente del 25/11/2026). Ricerca condotta tramite 4 ricercatori paralleli su gruppi di fonti (Infobandi CSVnet+principali; fonti nazionali/ministeriali; regionali Nord/Centro/Sicilia/Sardegna; Campania/Calabria/Basilicata). SEZIONE A: 16 nuovi bandi aggiunti (tra cui di particolare interesse: interno-fondoprogettazione-entilocali-2027, Fondo per la progettazione degli enti locali 2027 del Min. Interno, punteggio 5, finanzia direttamente le spese di progettazione che lo studio fattura ai Comuni; cosenza-cultura-piccoli-comuni-ed2-2026, II edizione Cultura nei Piccoli Comuni del MiC, punteggio 5, target esattamente i piccoli comuni come Castel San Giorgio). Aggiunta nuova voce di vocabolario 'progettazione-opere-pubbliche' (SYNONYMS/MACRO_LABELS in index.html) in modo additivo, introdotta dal bando interno-fondoprogettazione-entilocali-2027. 6 chiusure per scadenza naturale passata (3 confermate direttamente sul sito, 3 per data). cciaanapoli-associazionismo2026 aggiunto gia' come 'chiuso' (stato incerto, ciclo 2026 verosimilmente concluso). Diversi bandi segnalati come 'nuovi' da piu' ricercatori sono risultati duplicati di bandi gia' tracciati (Lo Sport e' Vita, Fabbrica - Spazi Civici per la Gioventu', SuperNova, Bando Valdese 2027, due avvisi Regione Lombardia gia' presenti con altro id): non sono stati creati doppioni, i record esistenti sono stati arricchiti con i dettagli emersi (beneficiari, note, scadenze). Ricalcolato il campo 'giorni' per tutti i bandi aperti con scadenza, per la correttezza del radar scadenze critiche. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 28/11): sportsalute-losportevita (scade oggi, ore 12:00); entro il 30/11: anci-spazi-pubblici-under35-iv, cn-premio-pignone-disabilita, cn-8x1000straordinario-culturascienza, axa-tacklingviolence-italiasenegal, otto-per-mille-induista-2026, lombardia-leva-civica-senior, piemonte-scuole-infanzia-paritarie-2026-27, basilicata-patrocinio-oneroso, mit-fondopiccolicomuni-strade2026; 01/12: cn-internationaltransfund, piemonte-santuari-animali, eic-premiodonneinnovatrici2027; 02/12: campania-spettro-autistico2026, regcampania-amaes-partenariati2026, campania-infeas2026-ceas, lazio-gev-enti-gestori-aree-protette, lazio-gev-areenaturali; 03/12: supernova-arci-energiaspazicisud (gruppi informali/circoli di comunita' Sud); 04/12: cn-eraseindifference2026, lazio-litorale-erosione-costiera2026, lazio-litorale-comunicostieri; 05/12: cultura-missione-comune2026, anci-sport-missione-comune2026; 07/12: cn-naveitalia-preselezione. SEZIONE B saltata: ultima_ricerca_fonti 19/11/2026, 9 giorni (soglia 14gg non raggiunta, prossima idonea dal 03/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 5 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026). SEGUITO STESSO GIORNO (28/11/2026, su richiesta esplicita dell'utente dopo aver segnalato il rallentamento delle scoperte): avviata un'indagine mirata, con approvazione live a procedere subito su SEZIONE B (normalmente non dovuta prima del 03/12) e a cercare anche nuove fondazioni. RISULTATO 1 - Regione Piemonte: risolto in modo definitivo il metodo di estrazione automatica (il link di dettaglio reale e' l'ancora server-side 'Per saperne di piu su...', non il link onclick della card; individuato anche il quirk del doppio parametro page e la inaffidabilita' del filtro 'Aperto' rispetto alla scadenza reale sul dettaglio) - fonte spostata da fonti_da_verificare_manualmente a fonti_aggiuntive come pienamente utilizzabile. Chiusi 2 bandi Piemonte risultati scaduti il 17/11/2026 nonostante il filtro regionale li mostrasse ancora come aperti (piemonte-violenza-assistita-minori-az5, piemonte-violenza-genere-scuole-az3); altri 2 bandi del filtro gia' chiusi correttamente in un ciclo precedente. RISULTATO 2 - Regione Veneto: non ancora risolto, ma confermato tecnicamente il meccanismo (tabella jQuery DataTables con serverSide:true, 793 bandi, dati caricati via AJAX non catturabile con fetch statico) - documentato in fonti.json un metodo preciso per risolverlo in un prossimo ciclo (cattura dell'endpoint AJAX via browser). RISULTATO 3 - Ricerca nuove fondazioni bancarie/filantropiche: validate e aggiunte 2 nuove fonti con beneficiari Comuni/ETS confermati esplicitamente nei testi dei bandi - Fondazione Carilucca (Toscana) e Fondazione Carisap (Marche); individuate altre 6 fondazioni 'parzialmente validate' (Cariverona, Carispezia, Carisbo, Cariparma, MPS, Tercas) da riverificare in un prossimo ciclo prima di aggiungerle definitivamente. Nessun nuovo bando pertinente aggiunto da questa ricerca (i bandi attualmente aperti delle due fondazioni validate riguardano spettacolo dal vivo/cultura, a bassa pertinenza per il profilo di supporto tecnico dello studio). RISULTATO 4 (diagnosi): confermata anche una probabile causa temporanea del rallentamento - Fondazione Cariplo ha restituito errore 403 in questo ciclo (era accessibile il 01/11/2026) e Regione Emilia-Romagna risulta renderizzata via JavaScript lato client (non estraibile via fetch statico) - entrambe annotate in fonti.json per riverifica nei prossimi cicli."
+  "note_ciclo": "Primo ciclo del nuovo task unificato (accorpa le 3 attivita' precedenti, ogni 3 giorni; precedente scansione bandi 28/11/2026). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 46 bandi), confrontati con l'archivio esistente; individuati 9 bandi Erasmus+/UE di nuova annualita' (scadenze 1^ vs 2^ scadenza), tutti a bassa pertinenza (generici gioventu'/mobilita', non specifici per assistenza tecnica a Comuni/ETS). Scansionate anche le altre 5 fonti principali e circa 30 fonti aggiuntive (CSV regionali, fondazioni bancarie, portali regionali, ministeri). Scoperte di rilievo: Fondazione Cariplo 'Transizione in Comune' (5 mln euro, partenariati Comune capoluogo + ETS, Fase 1 e' esplicitamente un Servizio di Assistenza Tecnica — punteggio 5); Regione Campania/Scabec, valorizzazione culturale territori, Linea B aperta a enti locali+associazioni+fondazioni (punteggio 4); Comune di Cosenza, avviso co-progettazione con ETS su PAL Quota Poverta' Estrema (punteggio 4); Fondazione Carilucca 'FUORILUOGO 2027' riservato a soli soggetti pubblici/Comuni (punteggio 4, scade tra 10 giorni). Corretti 11 bandi rimasti erroneamente 'aperto' nonostante scadenza gia' passata (28-30/11/2026), e integrata la scadenza mancante del bando mic-fnsv2027-progettispeciali (gia' tracciato, ora con scadenza 15/12/2026). Fondazione Cariplo e Regione Emilia-Romagna, segnalate nei cicli precedenti come bloccate (403 / rendering JS), sono risultate pienamente accessibili via browser in questo ciclo: nessun nuovo bando aperto su Emilia-Romagna oltre a quello gia' tracciato. Nessuna nuova voce di vocabolario necessaria: tutti i nuovi bandi sono stati ricondotti a tag SYNONYMS/MACRO_LABELS gia' esistenti. Copertura non esaustiva per i grandi portali regionali generalisti (Regione Toscana 151 bandi, Regione Sicilia 995 risultati, Regione Lombardia 14 pagine, Regione Lazio 106 avvisi): scansionate le prime pagine/risultati piu' recenti, coerenti con quanto gia' tracciato, senza paginazione esaustiva per limiti di tempo. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 01/12/2026): 3 bandi scadono oggi (cn-internationaltransfund, eic-premiodonneinnovatrici2027, piemonte-santuari-animali); altri 27 bandi aperti scadono tra il 02/12 e l'11/12/2026, tra cui le nuove scoperte carilucca-fuoriluogo2027-territoriinscena (11/12, riservato a Comuni) e cds-beniconfiscati2026/cn-beniconfiscati26 (10/12). Elenco completo sul sito e sulla dashboard. SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 3 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 8 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026)."
 }
