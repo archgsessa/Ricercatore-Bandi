@@ -1,54 +1,72 @@
 {
-  "ultima_verifica": "2026-12-01T07:20:00+00:00",
+  "ultima_verifica": "2026-12-04T10:30:00+00:00",
   "fonti_saltate": [
     {
       "fonte": "Portale Bandi DGCC (MiC)",
-      "motivo": "Login wall SPID/CIE confermato anche in questo ciclo; non raggiungibile ne' via fetch statico ne' via browser anonimo."
+      "motivo": "Login wall SPID/CIE confermato anche in questo ciclo; non raggiungibile ne' via fetch statico ne' via browser anonimo (il bando 'Cultura nei piccoli Comuni Edizione 2' qui individuato richiede comunque questo portale per la presentazione della domanda)."
     },
     {
-      "fonte": "Ministero del Turismo — Enti Territoriali",
-      "motivo": "Pagina renderizzata via JavaScript lato client; la navigazione browser non ha restituito l'elenco dei fondi/avvisi in questo ciclo (contenuto vuoto). Da riprovare con tecnica di estrazione diversa (es. lettura rete/API) in un prossimo ciclo."
+      "fonte": "CSV dei Due Mari (Reggio Calabria) — Bandi",
+      "motivo": "Il fetch in questo ciclo ha restituito contenuto di cache obsoleto risalente al 2018 (nessun link utile estratto); da riprovare con browser diretto in un prossimo ciclo."
     },
     {
-      "fonte": "GSE — Servizi per la PA",
-      "motivo": "Pagina hub senza elenco bandi/scadenze diretto; i contenuti utili sono in sottopagine/allegati PDF non esplorati per limiti di tempo in questo ciclo."
-    },
-    {
-      "fonte": "PNRR Istruzione — Avvisi",
-      "motivo": "Pagina con filtri JavaScript; l'elenco avvisi non si e' renderizzato nel testo estratto in questo ciclo, da riprovare con interazione sui filtri."
+      "fonte": "Grandi portali regionali generalisti (Regione Toscana ~160 bandi, Regione Sicilia 985 risultati, Regione Lombardia 14 pagine, Regione Lazio bandiavvisi 107 avvisi)",
+      "motivo": "Scansionate solo le prime pagine/risultati più recenti per limiti di tempo; nessuna discrepanza rilevata rispetto al tracciato esistente nei record controllati."
     }
   ],
   "nuovi": [
-    "cariplo-transizioneincomune",
-    "campania-scabec-valorizzazioneculturale2026",
-    "cosenza-coprogettazione-ets-palqpe",
-    "toscana-antifascismo-resistenza-2027-28",
-    "csp-trasformazionigeopolitiche2027",
-    "basilicata-legamiverdi",
-    "lombardia-levacivica-autofinanziata",
-    "carilucca-fuoriluogo2027-territoriinscena",
-    "cn-sportinclusione-giovanicrisiumanitarie",
-    "cn-ka1-partecipazionegiovani-1scad",
-    "cn-ka1-mobilitagioventu-1scad",
-    "cn-ka1-discovereu-inclusione",
-    "cn-ka1-mobilitasport-personale",
-    "cn-ka1-mobilita-formazioneprofessionale",
-    "cn-ka1-mobilita-educazioneadulti",
-    "cn-ka1-mobilita-scuola",
-    "cn-ka3-europeanyouthtogether"
+    "cariplo-destinazioneautonomia",
+    "aslnapoli1-albocogestori-ptripais",
+    "calabria-centripolivalenti-asd",
+    "mic-culturapiccolicomuni-edizione2"
+  ],
+  "riaperti_per_proroga": [
+    {
+      "id": "lombardia-leva-civica-senior",
+      "da": "2026-11-30",
+      "a": "2027-02-01",
+      "motivo": "Decreto n. 16226 del 25/11/2026, proroga con ampliamento platea"
+    },
+    {
+      "id": "regcampania-amaes-partenariati2026",
+      "da": "2026-12-02",
+      "a": "2026-12-18",
+      "motivo": "D.D. n. 631 del 01/12/2026"
+    }
   ],
   "chiusi": [
-    {"id": "anci-spazi-pubblici-under35-iv", "dal": "2026-11-30"},
-    {"id": "cn-premio-pignone-disabilita", "dal": "2026-11-30"},
-    {"id": "cn-8x1000straordinario-culturascienza", "dal": "2026-11-30"},
-    {"id": "lombardia-leva-civica-senior", "dal": "2026-11-30"},
-    {"id": "basilicata-patrocinio-oneroso", "dal": "2026-11-30"},
-    {"id": "axa-tacklingviolence-italiasenegal", "dal": "2026-11-30"},
-    {"id": "carisap-fondo-prossimita-ets2026", "dal": "2026-11-30"},
-    {"id": "sportsalute-losportevita", "dal": "2026-11-28"},
-    {"id": "otto-per-mille-induista-2026", "dal": "2026-11-30"},
-    {"id": "piemonte-scuole-infanzia-paritarie-2026-27", "dal": "2026-11-30"},
-    {"id": "mit-fondopiccolicomuni-strade2026", "dal": "2026-11-30"}
+    {
+      "id": "cn-internationaltransfund",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "campania-spettro-autistico2026",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "piemonte-santuari-animali",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "eic-premiodonneinnovatrici2027",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "lazio-gev-enti-gestori-aree-protette",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "lazio-gev-areenaturali",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "supernova-arci-energiaspazicisud",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "campania-infeas2026-ceas",
+      "dal": "2026-12-04"
+    }
   ],
-  "note_ciclo": "Primo ciclo del nuovo task unificato (accorpa le 3 attivita' precedenti, ogni 3 giorni; precedente scansione bandi 28/11/2026). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 46 bandi), confrontati con l'archivio esistente; individuati 9 bandi Erasmus+/UE di nuova annualita' (scadenze 1^ vs 2^ scadenza), tutti a bassa pertinenza (generici gioventu'/mobilita', non specifici per assistenza tecnica a Comuni/ETS). Scansionate anche le altre 5 fonti principali e circa 30 fonti aggiuntive (CSV regionali, fondazioni bancarie, portali regionali, ministeri). Scoperte di rilievo: Fondazione Cariplo 'Transizione in Comune' (5 mln euro, partenariati Comune capoluogo + ETS, Fase 1 e' esplicitamente un Servizio di Assistenza Tecnica — punteggio 5); Regione Campania/Scabec, valorizzazione culturale territori, Linea B aperta a enti locali+associazioni+fondazioni (punteggio 4); Comune di Cosenza, avviso co-progettazione con ETS su PAL Quota Poverta' Estrema (punteggio 4); Fondazione Carilucca 'FUORILUOGO 2027' riservato a soli soggetti pubblici/Comuni (punteggio 4, scade tra 10 giorni). Corretti 11 bandi rimasti erroneamente 'aperto' nonostante scadenza gia' passata (28-30/11/2026), e integrata la scadenza mancante del bando mic-fnsv2027-progettispeciali (gia' tracciato, ora con scadenza 15/12/2026). Fondazione Cariplo e Regione Emilia-Romagna, segnalate nei cicli precedenti come bloccate (403 / rendering JS), sono risultate pienamente accessibili via browser in questo ciclo: nessun nuovo bando aperto su Emilia-Romagna oltre a quello gia' tracciato. Nessuna nuova voce di vocabolario necessaria: tutti i nuovi bandi sono stati ricondotti a tag SYNONYMS/MACRO_LABELS gia' esistenti. Copertura non esaustiva per i grandi portali regionali generalisti (Regione Toscana 151 bandi, Regione Sicilia 995 risultati, Regione Lombardia 14 pagine, Regione Lazio 106 avvisi): scansionate le prime pagine/risultati piu' recenti, coerenti con quanto gia' tracciato, senza paginazione esaustiva per limiti di tempo. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 01/12/2026): 3 bandi scadono oggi (cn-internationaltransfund, eic-premiodonneinnovatrici2027, piemonte-santuari-animali); altri 27 bandi aperti scadono tra il 02/12 e l'11/12/2026, tra cui le nuove scoperte carilucca-fuoriluogo2027-territoriinscena (11/12, riservato a Comuni) e cds-beniconfiscati2026/cn-beniconfiscati26 (10/12). Elenco completo sul sito e sulla dashboard. SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 3 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 8 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026)."
+  "note_ciclo": "Secondo ciclo del nuovo task unificato (ogni 3 giorni; precedente scansione 01/12/2026). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 45 bandi su 45 gia' tracciati, nessuna novita'). Scansionate anche le altre 5 fonti principali e ~15 fonti aggiuntive (CSV regionali, fondazioni bancarie, portali regionali/ministeriali), con uso del browser integrato per le fonti bloccate da fetch statico (Fondazione Cariplo, Regione Lazio bandiavvisi, Regione Campania notizie). Individuati 4 bandi nuovi: Fondazione Cariplo 'Destinazione Autonomia' (18,5 mln euro, partenariati istituzioni+ETS su disabilita', Lombardia, punteggio 3 per lontananza geografica); MiC 'Cultura nei piccoli Comuni - Edizione 2' (comuni <25.000 ab. + partner non profit obbligatorio, punteggio 4, individuato via ricerca giornalistica mirata su bandi PNRR/statali); Regione Calabria 'Centri Polivalenti' (Ambiti Territoriali Sociali + ETS, punteggio 4); ASL Napoli 1 Centro albo co-gestori PTRI/PAIS (solo cooperative sociali, punteggio 2, bassa pertinenza). Individuate e corrette 2 proroghe non rilevate nel ciclo precedente, che avevano portato a chiudere erroneamente bandi ancora aperti: Regione Lombardia 'Leva civica lombarda senior' (prorogato dal 30/11 al 01/02/2027) e Regione Campania 'Progetto AMA ES' (prorogato dal 02/12 al 18/12/2026, bando ad alta pertinenza con HUB a Salerno). Corretti 8 bandi rimasti erroneamente 'aperto' nonostante scadenza passata (01-03/12/2026). Verificata tramite ricerca web mirata l'assenza di nuovi bandi PNRR/statali a breve scadenza oltre a quanto gia' tracciato (scartati risultati non pertinenti o non aggiornati: bando Funzione Pubblica 'Risorse in Comune' con scadenza riferita al 2025, bando innovazione sociale PA con scadenza gia' passata a giugno 2026). Confermata la proroga al 05/12/2026 di Sport/Cultura Missione Comune 2026, gia' correttamente tracciata nei cicli precedenti. SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 6 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 11 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026). ALERT SCADENZE CRITICHE (<=10 giorni da oggi 04/12/2026): 3 bandi scadono oggi (cn-eraseindifference2026, lazio-litorale-comunicostieri, lazio-litorale-erosione-costiera2026); Sport/Cultura Missione Comune 2026 scadono domani 05/12; altri 15 bandi aperti scadono tra il 07/12 e il 14/12/2026, tra cui le nuove scoperte calabria-centripolivalenti-asd (17/12, fuori da questa finestra ma vicino) e il bando aslnapoli1-albocogestori-ptripais (11/12). Elenco completo sul sito e sulla dashboard."
 }

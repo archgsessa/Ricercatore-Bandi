@@ -3867,16 +3867,16 @@
     ],
     "beneficiari": "Enti del Terzo settore e soggetti pubblici lombardi (verificare requisiti specifici nell'avviso integrale, codice RLJ12026053845).",
     "importo": "Non specificato",
-    "stato": "chiuso",
-    "scadenza": "2026-11-30",
-    "scadenza_testo": "30 nov 2026",
-    "giorni": 2,
+    "stato": "aperto",
+    "scadenza": "2027-02-01",
+    "scadenza_testo": "ore 17 del 1 febbraio 2027 (prorogato dal 30/11/2026 con ampliamento platea, decreto n. 16226 del 25/11/2026)",
+    "giorni": 59,
     "checklist": [
       "Verifica requisiti soggetto proponente",
       "Progetto di leva civica",
       "Piano attività"
     ],
-    "note": "Codice avviso RLJ12026053845.",
+    "note": "Codice avviso RLJ12026053845. AGGIORNAMENTO 04/12/2026: scadenza prorogata dal 30/11/2026 al 01/02/2027 con ampliamento della platea dei partecipanti (decreto n. 16226 del 25/11/2026), fonte CSV Lombardia.",
     "fonte": "Regione Lombardia — Bandi Terzo Settore e Volontariato",
     "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/terzo-settore-volontariato/leva-civica-lombarda-senior-RLJ12026053845",
     "tag": [
@@ -3886,7 +3886,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-12-01"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "lombardia-proloco",
@@ -5295,7 +5295,7 @@
     ],
     "beneficiari": "Organizzazioni guidate da persone trans (non confermato se corrispondano ad associazioni in senso tecnico).",
     "importo": "Non indicato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-01",
     "scadenza_testo": "01/12/2026",
     "giorni": 3,
@@ -5311,7 +5311,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Beneficiari non del tutto chiari: organizzazioni guidate da persone trans, verosimilmente associazioni ma non confermato nella pagina elenco.",
-    "aggiornato_il": "2026-10-19"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "cn-naveitalia-preselezione",
@@ -6884,7 +6884,7 @@
     ],
     "beneficiari": "Enti del Terzo Settore (ETS) iscritti al RUNTS, in qualita' di capofila di una rete (ATS) obbligatoriamente composta anche da: Ambito territoriale, ASL/distretto sanitario di riferimento, soggetti autorizzati ai servizi per il lavoro.",
     "importo": "Non indicato nel testo consultato; verificare Allegato 2 (Quadro economico di progetto) per i dettagli.",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-02",
     "scadenza_testo": "Prorogato alle ore 23:59 del 02/12/2026 (Decreto dirigenziale n. 427 del 30/10/2026); termine originario 02/11/2026",
     "giorni": 4,
@@ -6905,7 +6905,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Alta pertinenza: ETS RUNTS capofila di rete complessa (ATS multi-ente), profilo tipico di assistenza tecnico-documentale (formulario di progetto, quadro economico, cronoprogramma) per lo studio.",
-    "aggiornato_il": "2026-10-31"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "campania-contributi-progetti-ets-artt72-73",
@@ -7131,7 +7131,7 @@
     ],
     "beneficiari": "Rivolto esplicitamente a 'Terzo settore' secondo il filtro del portale regionale (destinatari precisi da verificare nel dettaglio del singolo avviso).",
     "importo": "Da verificare",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-01",
     "scadenza_testo": "01/12/2026 ore 12:00 (domande dal 29/10/2026)",
     "giorni": 3,
@@ -7148,7 +7148,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Rilevanza del destinatario (Terzo settore) confermata dal filtro di portale; scadenza/importo da verificare nel dettaglio.",
-    "aggiornato_il": "2026-11-05"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "piemonte-violenza-assistita-minori-az5",
@@ -8025,7 +8025,7 @@
     ],
     "beneficiari": "Donne founder/co-founder di aziende/organizzazioni costituite da almeno 2 anni",
     "importo": "Non indicato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-01",
     "scadenza_testo": "1 dicembre 2026",
     "checklist": [
@@ -8044,7 +8044,7 @@
     "pertinenza_bassa": true,
     "nota_pertinenza": "Premio a persona fisica/azienda, non coerente col modello di servizio dello studio.",
     "giorni": 3,
-    "aggiornato_il": "2026-11-05"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "carisal-restart2026-canneavento",
@@ -8705,7 +8705,7 @@
     ],
     "beneficiari": "Enti gestori di aree naturali protette regionali",
     "importo": "Non specificato",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-02",
     "scadenza_testo": "02/12/2026 ore 16:00",
     "checklist": [],
@@ -8721,7 +8721,7 @@
     "pertinenza_bassa": true,
     "nota_pertinenza": "Beneficiari sono spesso Enti Parco dedicati, non Comuni/ETS generici.",
     "giorni": 4,
-    "aggiornato_il": "2026-11-05"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "lazio-vittime-criminalita-ristoro-danni",
@@ -8825,8 +8825,8 @@
     "beneficiari": "Partenariati territoriali di almeno 3 soggetti, con un ETS capofila",
     "importo": "€ 6.154.359,80 complessivi",
     "stato": "aperto",
-    "scadenza": "2026-12-02",
-    "scadenza_testo": "ore 23:59 del 2 dicembre 2026",
+    "scadenza": "2026-12-18",
+    "scadenza_testo": "ore 23:59 del 18 dicembre 2026 (prorogata dal 02/12/2026 con D.D. n. 631 del 01/12/2026)",
     "checklist": [
       "Costituire un partenariato di almeno 3 soggetti con un ETS capofila",
       "Allegato B - Domanda di candidatura",
@@ -8834,7 +8834,7 @@
       "Allegato D - Dichiarazione sostitutiva",
       "Invio esclusivo via PEC a politiche.sociali@pec.regione.campania.it"
     ],
-    "note": "Decreto Dirigenziale n. 430 del 30/10/2026, BURC n.60 del 02/11/2026. Un HUB è previsto in provincia di Salerno.",
+    "note": "Decreto Dirigenziale n. 430 del 30/10/2026, BURC n.60 del 02/11/2026. Un HUB è previsto in provincia di Salerno. AGGIORNAMENTO 04/12/2026: termine prorogato dal 02/12/2026 al 18/12/2026 (D.D. n. 631 del 01/12/2026), fonte Regione Campania.",
     "fonte": "Regione Campania — Regione Informa / Notizie",
     "link": "https://www.regione.campania.it/regione-informa/notizie/progetto-ama-es-individuazione-partenariati-l-inclusione-adulti-uscita-istituti-penitenziari",
     "tag": [
@@ -8846,8 +8846,8 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "ETS capofila richiesto, importo rilevante, HUB previsto proprio in provincia di Salerno: massima pertinenza.",
-    "giorni": 4,
-    "aggiornato_il": "2026-11-05"
+    "giorni": 14,
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "regcampania-multinterventodonnevv2026",
@@ -9230,7 +9230,7 @@
     ],
     "beneficiari": "Gruppi informali di almeno 7 persone e associazioni/enti del terzo settore già costituiti, nelle regioni del Sud Italia",
     "importo": "Budget totale 528.000 €; contributi a fondo perduto da 3.000 a 20.000 € per progetto",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-03",
     "scadenza_testo": "3 dicembre 2026, ore 13:00",
     "giorni": 5,
@@ -9251,7 +9251,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-28"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "csp-ia-economiasociale",
@@ -9581,7 +9581,7 @@
     ],
     "beneficiari": "C.E.A.S. riconosciuti dalla Regione Campania, anche d'intesa con enti pubblici, istituzioni scolastiche/universitarie e associazioni ambientaliste.",
     "importo": "Non specificato nella notizia; verificare il Decreto Dirigenziale n. 429 del 17/11/2026",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-02",
     "scadenza_testo": "dalle ore 14:00 del 19/11/2026 alle ore 12:00 del 2/12/2026",
     "giorni": 4,
@@ -9601,7 +9601,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-19"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "lazio-istituticulturali-ciclo2627",
@@ -9711,7 +9711,7 @@
     ],
     "beneficiari": "Enti gestori delle aree naturali protette regionali del Lazio.",
     "importo": "Non specificato nell'elenco avvisi",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-02",
     "scadenza_testo": "02/12/2026 ore 16:00",
     "giorni": 4,
@@ -9731,7 +9731,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Beneficiari limitati agli enti gestori di aree naturali protette regionali, categoria ristretta rispetto al profilo standard.",
-    "aggiornato_il": "2026-11-19"
+    "aggiornato_il": "2026-12-04"
   },
   {
     "id": "piemonte-scuoleinfanzia-paritarie2026-27",
@@ -11000,5 +11000,149 @@
     "pertinenza_bassa": true,
     "nota_pertinenza": "Bando generico UE (Erasmus+ reti giovanili), non specifico per assistenza tecnica a Comuni/ETS/associazioni.",
     "aggiornato_il": "2026-12-01"
+  },
+  {
+    "id": "cariplo-destinazioneautonomia",
+    "titolo": "Destinazione Autonomia: progetti di vita, progetti di territorio",
+    "ente": "Fondazione Cariplo e Regione Lombardia",
+    "oggetto": "Bando per sostenere la realizzazione dei Progetti di Vita di persone con disabilità (16-70 anni), rafforzando la collaborazione tra istituzioni (Comuni/Ambiti territoriali), enti del Terzo Settore, servizi e comunità locali. Finanzia anche, con risorse regionali, la creazione/adeguamento di posti letto in soluzioni abitative innovative (gruppi appartamento, co-housing) per persone con disabilità e non autosufficienza.",
+    "area_testo": "Lombardia",
+    "regioni": [
+      "Lombardia"
+    ],
+    "beneficiari": "Partenariati tra istituzioni pubbliche (Comuni, Ambiti territoriali), enti del Terzo Settore, servizi socio-sanitari e comunità locali.",
+    "importo": "18,5 milioni di euro complessivi (10 mln Fondazione Cariplo + 8,5 mln Regione Lombardia); contributo per progetto da 100.000 a 1.500.000 euro, cofinanziamento minimo 30%",
+    "stato": "aperto",
+    "scadenza": "2027-04-01",
+    "scadenza_testo": "01/04/2027",
+    "giorni": 118,
+    "checklist": [
+      "Costituire partenariato tra istituzioni (Comuni/Ambiti) ed enti del Terzo Settore",
+      "Progetto di Vita personalizzato e partecipato",
+      "Documentazione tecnica per soluzioni abitative innovative (se risorse regionali)",
+      "Cofinanziamento minimo 30% del costo totale",
+      "Consultare Guida alla presentazione dei progetti e Criteri di ammissibilità (area riservata)"
+    ],
+    "note": "Bando promosso congiuntamente da Fondazione Cariplo (Area Attività Filantropiche Trasversali e Sfide di Mandato) e Regione Lombardia (DG Famiglia, Solidarietà sociale, Disabilità e Pari opportunità). Rientra nella Sfida 'Destinazione Autonomia'. Al momento della rilevazione (04/12/2026) non erano ancora online i modelli degli allegati obbligatori né le FAQ: verificare evoluzione nei prossimi cicli. Contatto: Sfidadisabilita@fondazionecariplo.it",
+    "fonte": "Fondazione Cariplo — Bandi",
+    "link": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
+    "tag": [
+      "disabilita",
+      "inclusione-sociale",
+      "terzo-settore-generico"
+    ],
+    "punteggio": 3,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Bando di grande rilevanza tematica (18,5 mln€, partenariati Comuni+ETS) ma circoscritto alla sola Lombardia, lontano dalla sede dello studio: inclusione a bassa priorità operativa ma utile da monitorare per eventuali repliche in altre regioni.",
+    "aggiornato_il": "2026-12-04"
+  },
+  {
+    "id": "aslnapoli1-albocogestori-ptripais",
+    "titolo": "Riapertura termini Albo dei Co-gestori dei progetti PTRI/PAIS sostenuti da Budget di Salute",
+    "ente": "ASL Napoli 1 Centro — U.O.C. Coordinamento delle Attività Sociosanitarie",
+    "oggetto": "Iscrizione all'Albo dei soggetti co-gestori di progetti terapeutico-riabilitativi individuali (PTRI) e progetti di assistenza individuale sociosanitaria (PAIS) finanziati con Budget di Salute, per percorsi personalizzati nelle aree Casa/Habitat sociale, Formazione/Lavoro e Apprendimento/Socialità/Affettività.",
+    "area_testo": "Comune di Napoli",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Cooperative sociali di tipo B e cooperative sociali ad oggetto misto (tipo A e B), con sede legale e/o operativa nel Comune di Napoli e comprovata esperienza nel settore.",
+    "importo": "Non specificato (iscrizione ad albo, non contributo diretto)",
+    "stato": "aperto",
+    "scadenza": "2026-12-11",
+    "scadenza_testo": "entro il quindicesimo giorno dalla pubblicazione (avviso del 26/11/2026; termine stimato 11/12/2026, da verificare sull'avviso ufficiale ASL)",
+    "giorni": 7,
+    "checklist": [
+      "Verificare forma giuridica ammessa (solo cooperative sociali tipo B o miste A/B)",
+      "Modello A — domanda e dichiarazioni con documento del legale rappresentante",
+      "Modello B — formulario della proposta progettuale",
+      "Invio esclusivo via PEC a coordinamento.attivitasociosanitarie@pec.aslna1centro.it"
+    ],
+    "note": "Riapertura termini per nuove iscrizioni all'Albo (non un bando a contributo diretto ma un elenco di soggetti accreditabili per la co-gestione di progetti individuali). Scadenza calcolata, da riverificare nell'avviso ufficiale ASL.",
+    "fonte": "CSV Napoli — Bandi",
+    "link": "https://www.aslnapoli1centro.it/documents/20121/366117/All.+n.+01-AVVISO+PUBBLICO+PER+LA+RIAPERTURA+DEI+TERMINI+PER+LE+NUOVE+ISTANZE+DI+ISCRIZIONE+ALL%E2%80%99ALBO+DEI+COGESTORI.pdf",
+    "tag": [
+      "terzo-settore-generico",
+      "inclusione-sociale",
+      "impresa-sociale"
+    ],
+    "punteggio": 2,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Beneficiari limitati a sole cooperative sociali di tipo B/miste con sede a Napoli; non è un bando a contributo ma un'iscrizione ad albo di soggetti co-gestori. Bassa pertinenza per il profilo tipico (comuni/ODV/APS/fondazioni), utile solo se un cliente è una cooperativa sociale napoletana.",
+    "aggiornato_il": "2026-12-04"
+  },
+  {
+    "id": "calabria-centripolivalenti-asd",
+    "titolo": "Avviso pubblico per l'avvio e il potenziamento dei Centri Polivalenti (PR Calabria FESR-FSE 2021-2027)",
+    "ente": "Regione Calabria — Dipartimento Welfare",
+    "oggetto": "Finanziamento per l'avvio/potenziamento di Centri Polivalenti, strutture socio-assistenziali semiresidenziali (non terapeutico-sanitarie) rivolte a persone con disturbo dello spettro autistico (16-40 anni, anche con ulteriori disabilità), da realizzare tramite co-progettazione tra Ambiti Territoriali Sociali ed Enti del Terzo Settore.",
+    "area_testo": "Calabria — per Ambito Territoriale Sociale, tramite Comune capofila",
+    "regioni": [
+      "Calabria"
+    ],
+    "beneficiari": "Ambiti Territoriali Sociali (proposta presentata dal Comune capofila) in co-progettazione con Enti del Terzo Settore iscritti al RUNTS.",
+    "importo": "Risorse ripartite in base alla popolazione residente nel territorio dell'Ambito (importo complessivo non indicato nella pagina)",
+    "stato": "aperto",
+    "scadenza": "2026-12-17",
+    "scadenza_testo": "17 dicembre 2026",
+    "giorni": 13,
+    "checklist": [
+      "Costituire Ambito Territoriale Sociale con Comune capofila",
+      "Individuare ETS iscritto RUNTS come partner di co-progettazione",
+      "Proposta progettuale del Centro Polivalente",
+      "Invio esclusivo via PEC a dipartimento.welfare@pec.regione.calabria.it"
+    ],
+    "note": "Pubblicato sul BURC n. 237 del 17/11/2026. PR Calabria FESR-FSE 2021-2027.",
+    "fonte": "CSV Cosenza — Bandi",
+    "link": "https://www.regione.calabria.it/bandi/pr-calabria-fesr-fse-2021-2027-avviso-pubblico-centri-polivalenti/",
+    "tag": [
+      "disabilita",
+      "inclusione-sociale",
+      "terzo-settore-generico"
+    ],
+    "punteggio": 4,
+    "ruolo": "assistenza_rup",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Coinvolge direttamente il Comune capofila dell'Ambito nella presentazione della proposta e nella co-progettazione con ETS: buona opportunità di assistenza tecnica/RUP, anche se circoscritta alla Calabria.",
+    "aggiornato_il": "2026-12-04"
+  },
+  {
+    "id": "mic-culturapiccolicomuni-edizione2",
+    "titolo": "Cultura nei piccoli Comuni — Edizione 2 (Azione Estiva)",
+    "ente": "Ministero della Cultura — Direzione Generale Creatività Contemporanea",
+    "oggetto": "Contributi per progetti culturali promossi da Comuni con meno di 25.000 abitanti (anche in rete, con Comune capofila), con obbligo di almeno un partner non profit (ente pubblico, ETS iscritto/in iscrizione RUNTS, o associazione/comitato ex Codice civile). Progetti da realizzare tra il 1 giugno e il 30 settembre 2027. Seconda edizione dopo quella scaduta il 31/08/2026.",
+    "area_testo": "Nazionale — Comuni con meno di 25.000 abitanti",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Comuni italiani con meno di 25.000 abitanti (singoli o in rete con Comune capofila), con almeno un partner non profit (ente pubblico, ETS/RUNTS, o associazione/comitato).",
+    "importo": "Non specificato nella notizia (Decreto 621): verificare l'avviso ufficiale sul Portale Bandi DGCC",
+    "stato": "aperto",
+    "scadenza": "2027-01-28",
+    "scadenza_testo": "28 gennaio 2027, ore 12:00",
+    "giorni": 55,
+    "checklist": [
+      "Verificare popolazione comunale <25.000 abitanti (o costituire rete di comuni con capofila)",
+      "Individuare partner non profit (ente pubblico, ETS RUNTS, o associazione/comitato)",
+      "Allegato A — autocertificazione requisiti generali",
+      "Allegato B — accordo di partenariato",
+      "Allegato C — lettera di intenti per l'accordo di partenariato",
+      "Allegato D — lettera di impegno al cofinanziamento",
+      "Presentazione esclusiva tramite Portale Bandi DGCC (richiede autenticazione SPID/CIE)"
+    ],
+    "note": "Riapertura della seconda edizione (prima edizione scaduta il 31/08/2026, monitorata da cicli precedenti). Pubblicata il 20/11/2026. Presentazione tramite portalebandidgcc.cultura.gov.it, portale soggetto a login SPID/CIE (fonte già segnalata come non raggiungibile da fetch/browser automatico per la consultazione, ma qui individuata tramite fonte giornalistica esterna).",
+    "fonte": "Ministero della Cultura — Bandi e concorsi / ricerca web",
+    "link": "https://creativitacontemporanea.cultura.gov.it/cultura-piccolicomuni-edizione2/",
+    "tag": [
+      "musica-cultura",
+      "famiglia",
+      "terzo-settore-generico"
+    ],
+    "punteggio": 4,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Ottima corrispondenza col profilo: piccoli comuni (anche in rete) con partner ETS/associazioni obbligatorio, richiede accordo di partenariato e documentazione articolata — spazio concreto per assistenza tecnica allo studio.",
+    "aggiornato_il": "2026-12-04"
   }
 ]
