@@ -11144,5 +11144,41 @@
     "pertinenza_bassa": false,
     "nota_pertinenza": "Ottima corrispondenza col profilo: piccoli comuni (anche in rete) con partner ETS/associazioni obbligatorio, richiede accordo di partenariato e documentazione articolata — spazio concreto per assistenza tecnica allo studio.",
     "aggiornato_il": "2026-12-04"
+  },
+  {
+    "id": "campania-arus-culturasportiva2027",
+    "titolo": "Avviso di manifestazione d'interesse per l'organizzazione di iniziative promozionali della cultura sportiva — Annualità 2027",
+    "ente": "Regione Campania — ARUS (Agenzia Regionale Uno Sport)",
+    "oggetto": "La Regione Campania, attraverso l'ARUS, investe 2 milioni di euro per sostenere eventi sportivi internazionali, nazionali, regionali e locali da realizzare nel corso del 2027, da ospitare nelle principali strutture regionali autorizzate. Iniziative volte a promuovere la cultura sportiva, l'inclusione sociale e la parità di genere.",
+    "area_testo": "Campania",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Soggetti con sede operativa in Campania: Province, Città Metropolitana, Comuni e loro aggregazioni; Università e istituzioni scolastiche; Federazioni sportive, Discipline Sportive Associate ed Enti di Promozione Sportiva; Associazioni e società sportive senza scopo di lucro, enti morali e soggetti del Terzo settore.",
+    "importo": "Dotazione complessiva 2 milioni di euro; contributo fino a 80.000 € per eventi di rilevanza nazionale/regionale/comunale, fino a 200.000 € per eventi di rilevanza internazionale; copertura dal 10% all'80% del disavanzo ammissibile",
+    "stato": "aperto",
+    "scadenza": "2027-01-15",
+    "scadenza_testo": "entro le ore 23:59:59 del 15/01/2027",
+    "giorni": 42,
+    "checklist": [
+      "Verificare sede operativa in Campania",
+      "Manifestazione di interesse (modulo allegato)",
+      "Domanda di partecipazione (Domanda di partecipazione.docx)",
+      "Invio esclusivo via PEC a aru2019@pec.regione.campania.it, oggetto: 'Accordo per la Coesione Regione Campania - Iniziative promozionali della cultura sportiva 2027'",
+      "Consultare Determina n. 169 del 30/11/2026 e Informativa trattamento dati personali"
+    ],
+    "note": "Individuato tramite segnalazione dell'utente (post Facebook di Lucia Fortini) e confermato sulla pagina ufficiale Regione Campania — Notizie, sezione tematica 'Sport e politiche giovanili' (non intercettato nei cicli precedenti perché le scansioni di Regione Campania si erano concentrate sul filtro 'Associazioni e terzo settore'; da monitorare anche il filtro Sport nei prossimi cicli). Determina del Direttore Generale ARUS n. 169 del 30/11/2026, pubblicato il 01/12/2026.",
+    "fonte": "Regione Campania — Notizie e Avvisi (filtro Sport e politiche giovanili)",
+    "link": "https://www.regione.campania.it/regione-informa/notizie/avviso-manifestazione-d-interesse-l-organizzazione-iniziative-promozionali-cultura-sportiva-annualita-2027",
+    "tag": [
+      "sport",
+      "terzo-settore-generico",
+      "parita-di-genere"
+    ],
+    "punteggio": 5,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Ottima corrispondenza col profilo: Comuni, Province, Città Metropolitana, associazioni/società sportive e soggetti del Terzo Settore in Campania (territorio dello studio), contributi fino a 200.000€, documentazione articolata (manifestazione di interesse + domanda).",
+    "aggiornato_il": "2026-12-04"
   }
 ]
