@@ -15,10 +15,158 @@
     }
   ],
   "nuovi": [
-    "cariplo-destinazioneautonomia",
-    "aslnapoli1-albocogestori-ptripais",
-    "calabria-centripolivalenti-asd",
-    "mic-culturapiccolicomuni-edizione2"
+    {
+      "id": "lom-changethegame-sportinclusivo",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "interno-fondoprogettazione-entilocali-2027",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "sportsalute-rigenerazioni-fase3",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "mase-climatecitycontract-programma",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "mic-fnsv2027-progettispeciali",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "mase-pelagos-partenariato2026-2028",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "lombardia-gestione-volontari-levacivica",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "lombardia-forum-giovani-occupazione",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "lazio-rendicontazione-musei-ecomusei2025",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "piemonte-stampa-periodica-locale-lr18-2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "campania-valorizzazione-culturale-territori2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "cciaanapoli-sportello-comuni2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "cciaanapoli-associazionismo2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "cosenza-coprogettazione-pal-qpe2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "duemari-regionecalabria-iniziative2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "cosenza-cultura-piccoli-comuni-ed2-2026",
+      "dal": "2026-11-28"
+    },
+    {
+      "id": "cariplo-transizioneincomune",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "campania-scabec-valorizzazioneculturale2026",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cosenza-coprogettazione-ets-palqpe",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "toscana-antifascismo-resistenza-2027-28",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "csp-trasformazionigeopolitiche2027",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "basilicata-legamiverdi",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "lombardia-levacivica-autofinanziata",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "carilucca-fuoriluogo2027-territoriinscena",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-sportinclusione-giovanicrisiumanitarie",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-partecipazionegiovani-1scad",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-mobilitagioventu-1scad",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-discovereu-inclusione",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-mobilitasport-personale",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-mobilita-formazioneprofessionale",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-mobilita-educazioneadulti",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka1-mobilita-scuola",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cn-ka3-europeanyouthtogether",
+      "dal": "2026-12-01"
+    },
+    {
+      "id": "cariplo-destinazioneautonomia",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "aslnapoli1-albocogestori-ptripais",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "calabria-centripolivalenti-asd",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "mic-culturapiccolicomuni-edizione2",
+      "dal": "2026-12-04"
+    },
+    {
+      "id": "campania-arus-culturasportiva2027",
+      "dal": "2026-12-04"
+    }
   ],
   "riaperti_per_proroga": [
     {
@@ -68,5 +216,5 @@
       "dal": "2026-12-04"
     }
   ],
-  "note_ciclo": "Secondo ciclo del nuovo task unificato (ogni 3 giorni; precedente scansione 01/12/2026). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 45 bandi su 45 gia' tracciati, nessuna novita'). Scansionate anche le altre 5 fonti principali e ~15 fonti aggiuntive (CSV regionali, fondazioni bancarie, portali regionali/ministeriali), con uso del browser integrato per le fonti bloccate da fetch statico (Fondazione Cariplo, Regione Lazio bandiavvisi, Regione Campania notizie). Individuati 4 bandi nuovi: Fondazione Cariplo 'Destinazione Autonomia' (18,5 mln euro, partenariati istituzioni+ETS su disabilita', Lombardia, punteggio 3 per lontananza geografica); MiC 'Cultura nei piccoli Comuni - Edizione 2' (comuni <25.000 ab. + partner non profit obbligatorio, punteggio 4, individuato via ricerca giornalistica mirata su bandi PNRR/statali); Regione Calabria 'Centri Polivalenti' (Ambiti Territoriali Sociali + ETS, punteggio 4); ASL Napoli 1 Centro albo co-gestori PTRI/PAIS (solo cooperative sociali, punteggio 2, bassa pertinenza). Individuate e corrette 2 proroghe non rilevate nel ciclo precedente, che avevano portato a chiudere erroneamente bandi ancora aperti: Regione Lombardia 'Leva civica lombarda senior' (prorogato dal 30/11 al 01/02/2027) e Regione Campania 'Progetto AMA ES' (prorogato dal 02/12 al 18/12/2026, bando ad alta pertinenza con HUB a Salerno). Corretti 8 bandi rimasti erroneamente 'aperto' nonostante scadenza passata (01-03/12/2026). Verificata tramite ricerca web mirata l'assenza di nuovi bandi PNRR/statali a breve scadenza oltre a quanto gia' tracciato (scartati risultati non pertinenti o non aggiornati: bando Funzione Pubblica 'Risorse in Comune' con scadenza riferita al 2025, bando innovazione sociale PA con scadenza gia' passata a giugno 2026). Confermata la proroga al 05/12/2026 di Sport/Cultura Missione Comune 2026, gia' correttamente tracciata nei cicli precedenti. SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 6 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 11 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026). ALERT SCADENZE CRITICHE (<=10 giorni da oggi 04/12/2026): 3 bandi scadono oggi (cn-eraseindifference2026, lazio-litorale-comunicostieri, lazio-litorale-erosione-costiera2026); Sport/Cultura Missione Comune 2026 scadono domani 05/12; altri 15 bandi aperti scadono tra il 07/12 e il 14/12/2026, tra cui le nuove scoperte calabria-centripolivalenti-asd (17/12, fuori da questa finestra ma vicino) e il bando aslnapoli1-albocogestori-ptripais (11/12). Elenco completo sul sito e sulla dashboard."
+  "note_ciclo": "Secondo ciclo del nuovo task unificato (ogni 3 giorni; precedente scansione 01/12/2026). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 45 bandi su 45 gia' tracciati, nessuna novita'). Scansionate anche le altre 5 fonti principali e ~15 fonti aggiuntive (CSV regionali, fondazioni bancarie, portali regionali/ministeriali), con uso del browser integrato per le fonti bloccate da fetch statico (Fondazione Cariplo, Regione Lazio bandiavvisi, Regione Campania notizie). Individuati 4 bandi nuovi: Fondazione Cariplo 'Destinazione Autonomia' (18,5 mln euro, partenariati istituzioni+ETS su disabilita', Lombardia, punteggio 3 per lontananza geografica); MiC 'Cultura nei piccoli Comuni - Edizione 2' (comuni <25.000 ab. + partner non profit obbligatorio, punteggio 4, individuato via ricerca giornalistica mirata su bandi PNRR/statali); Regione Calabria 'Centri Polivalenti' (Ambiti Territoriali Sociali + ETS, punteggio 4); ASL Napoli 1 Centro albo co-gestori PTRI/PAIS (solo cooperative sociali, punteggio 2, bassa pertinenza). Individuate e corrette 2 proroghe non rilevate nel ciclo precedente, che avevano portato a chiudere erroneamente bandi ancora aperti: Regione Lombardia 'Leva civica lombarda senior' (prorogato dal 30/11 al 01/02/2027) e Regione Campania 'Progetto AMA ES' (prorogato dal 02/12 al 18/12/2026, bando ad alta pertinenza con HUB a Salerno). Corretti 8 bandi rimasti erroneamente 'aperto' nonostante scadenza passata (01-03/12/2026). Verificata tramite ricerca web mirata l'assenza di nuovi bandi PNRR/statali a breve scadenza oltre a quanto gia' tracciato (scartati risultati non pertinenti o non aggiornati: bando Funzione Pubblica 'Risorse in Comune' con scadenza riferita al 2025, bando innovazione sociale PA con scadenza gia' passata a giugno 2026). Confermata la proroga al 05/12/2026 di Sport/Cultura Missione Comune 2026, gia' correttamente tracciata nei cicli precedenti. SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 6 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 23/11/2026, 11 giorni (soglia 14gg non raggiunta, prossima idonea dal 07/12/2026). ALERT SCADENZE CRITICHE (<=10 giorni da oggi 04/12/2026): 3 bandi scadono oggi (cn-eraseindifference2026, lazio-litorale-comunicostieri, lazio-litorale-erosione-costiera2026); Sport/Cultura Missione Comune 2026 scadono domani 05/12; altri 15 bandi aperti scadono tra il 07/12 e il 14/12/2026, tra cui le nuove scoperte calabria-centripolivalenti-asd (17/12, fuori da questa finestra ma vicino) e il bando aslnapoli1-albocogestori-ptripais (11/12). Elenco completo sul sito e sulla dashboard. CORREZIONE 04/12/2026 (ore pomeridiane): individuato un bug di formato risalente almeno al ciclo del 28/11/2026 — il campo 'nuovi' veniva scritto come semplice array di stringhe (id), mentre index.html si aspetta un array di oggetti {id, dal} per popolare il riquadro 'NUOVI BANDI' in homepage (funzione renderNuovi). Il riquadro non ha quindi mai mostrato alcun bando per almeno gli ultimi 4-5 cicli. Ricostruito il campo nel formato corretto, retrodatando le voci dei cicli 28/11, 01/12 e 04/12 (quelle piu' vecchie usciranno automaticamente dalla finestra di 7 giorni lato client). Verificare in ogni ciclo futuro che 'nuovi' resti nel formato [{id, dal}, ...]."
 }
