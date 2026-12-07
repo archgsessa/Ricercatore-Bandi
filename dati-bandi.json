@@ -10074,7 +10074,7 @@
       "Costituire partenariato con almeno 2 altri soggetti ammissibili",
       "Candidatura tramite piattaforma bandi.sportesalute.eu"
     ],
-    "note": "I Comuni non risultano beneficiari diretti (possono partecipare solo come Enti Pubblici partner, non capofila). Accesso riservato a chi ha già completato la Fase 2.",
+    "note": "I Comuni non risultano beneficiari diretti (possono partecipare solo come Enti Pubblici partner, non capofila). Accesso riservato a chi ha già completato la Fase 2. [Riconfermato nel ciclo del 07/12/2026, segnalato anche da Dipartimento Politiche Giovanili e CSV Napoli/Salerno.]",
     "fonte": "Sport e Salute S.p.A. — Bandi e Avvisi",
     "link": "https://www.sportesalute.eu/rigenerazioni/avviso-pubblico.html",
     "tag": [
@@ -10087,7 +10087,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-28"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "mase-climatecitycontract-programma",
@@ -11211,7 +11211,7 @@
       "immobili-pubblici"
     ],
     "punteggio": 3,
-    "ruolo": "Redazione documentazione per conto dell'ente",
+    "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
     "aggiornato_il": "2026-12-07"
@@ -11239,7 +11239,7 @@
       "giustizia-riparativa-reinserimento"
     ],
     "punteggio": 2,
-    "ruolo": "Da verificare",
+    "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Ambito Basilicata; beneficiari non chiari, necessaria verifica del testo integrale.",
     "aggiornato_il": "2026-12-07"
@@ -11269,7 +11269,7 @@
       "immigrazione-integrazione"
     ],
     "punteggio": 3,
-    "ruolo": "Redazione documentazione per conto dell'ente",
+    "ruolo": "redazione_documentazione",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Tema perfettamente in target ma bando chiuso; segnalato per monitoraggio futuro.",
     "aggiornato_il": "2026-12-07"
@@ -11304,44 +11304,9 @@
       "europa-creativa"
     ],
     "punteggio": 3,
-    "ruolo": "Redazione documentazione per conto dell'ente",
+    "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Rilevante per Comuni medio-grandi con ambizioni di candidatura culturale europea.",
-    "aggiornato_il": "2026-12-07"
-  },
-  {
-    "id": "sportsalute-rigenerazioni-fase3",
-    "titolo": "RiGenerazioni – Avviso Pubblico Fase 3",
-    "ente": "Sport e Salute S.p.A. / Dipartimento Politiche Giovanili e SCU",
-    "oggetto": "Finanziamento di progetti esecutivi di comunità a traino giovanile (14-35 anni) per prevenire e contrastare il disagio giovanile. Partenariato di almeno 3 soggetti tra ETS RUNTS, soggetti pubblici (comuni inclusi) e ASD/SSD.",
-    "area_testo": "Nazionale",
-    "regioni": [
-      "Nazionale"
-    ],
-    "beneficiari": "Capofila già ammesso Fase 1/2; partner ETS RUNTS, enti pubblici (comuni), ASD/SSD",
-    "importo": "Dotazione 25.000.000 €; contributo per progetto 150.000–250.000 €",
-    "stato": "aperto",
-    "scadenza": "2026-12-21",
-    "scadenza_testo": "dalle ore 16:00 del 18/11/2026 alle ore 12:00 del 21/12/2026",
-    "giorni": 14,
-    "checklist": [
-      "Verificare ammissione Fase 1/2 del capofila",
-      "Accordo di partenariato digitale",
-      "Piano finanziario con polizza fideiussoria"
-    ],
-    "note": "Comuni/ETS possono entrare come partner e necessitano di supporto tecnico-amministrativo.",
-    "fonte": "Sport e Salute — Bandi e Avvisi",
-    "link": "https://www.sportesalute.eu/images/rigenerazioni/RiGenerazioni_Avviso_Pubblico_Fase_3.pdf",
-    "tag": [
-      "giovani",
-      "terzo-settore-generico",
-      "sport",
-      "inclusione-sociale"
-    ],
-    "punteggio": 4,
-    "ruolo": "Redazione documentazione per conto dell'ente",
-    "pertinenza_bassa": false,
-    "nota_pertinenza": "Capofila deve essere già ammesso in Fase 1; comuni/ETS possono entrare come partner.",
     "aggiornato_il": "2026-12-07"
   },
   {
@@ -11372,7 +11337,7 @@
       "inclusione-sociale"
     ],
     "punteggio": 3,
-    "ruolo": "Assistenza RUP/supporto tecnico-amministrativo",
+    "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Scadenza molto ravvicinata: segnalato soprattutto per monitorare i prossimi avvisi SAI periodici.",
     "aggiornato_il": "2026-12-07"
@@ -11402,7 +11367,7 @@
       "poverta-marginalita"
     ],
     "punteggio": 3,
-    "ruolo": "Redazione documentazione per conto dell'ente",
+    "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Nessuna edizione attualmente aperta: valore di monitoraggio per quando verrà ripubblicato un nuovo avviso.",
     "aggiornato_il": "2026-12-07"
@@ -11432,7 +11397,7 @@
       "inclusione-sociale"
     ],
     "punteggio": 3,
-    "ruolo": "Redazione documentazione per conto dell'ente",
+    "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Nessun bando attualmente aperto: segnalato per alta pertinenza geografica e valore di monitoraggio futuro.",
     "aggiornato_il": "2026-12-07"
