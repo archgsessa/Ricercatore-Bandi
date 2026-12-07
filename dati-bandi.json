@@ -222,7 +222,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-10",
     "scadenza_testo": "10 dic 2026",
-    "giorni": 12,
+    "giorni": 3,
     "checklist": [
       "Idea progettuale (fase 1) su Chàiros",
       "Bene assegnato da massimo 3 anni",
@@ -719,7 +719,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-31",
     "scadenza_testo": "31 dic 2026",
-    "giorni": 33,
+    "giorni": 24,
     "checklist": [
       "Domanda a segreteria@fispo.it",
       "Descrizione della linea di intervento scelta"
@@ -752,7 +752,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-31",
     "scadenza_testo": "31 dic 2026",
-    "giorni": 33,
+    "giorni": 24,
     "checklist": [
       "Contatto preliminare su piattaforma Re@dy",
       "Progettazione di dettaglio (fase 2)",
@@ -1450,7 +1450,7 @@
     "stato": "aperto",
     "scadenza": "2027-06-30",
     "scadenza_testo": "30 giu 2027",
-    "giorni": 214,
+    "giorni": 205,
     "checklist": [
       "Partenariato su piattaforma Chàiros",
       "Individuazione co-finanziatore",
@@ -1483,7 +1483,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-31",
     "scadenza_testo": "31 dic 2026",
-    "giorni": 33,
+    "giorni": 24,
     "checklist": [
       "Verificare requisiti di ammissibilità sulla pagina del bando",
       "Verificare modalità e piattaforma di invio della domanda"
@@ -2171,7 +2171,7 @@
     "stato": "aperto",
     "scadenza": "2027-09-22",
     "scadenza_testo": "22 set 2027",
-    "giorni": 298,
+    "giorni": 289,
     "checklist": [
       "Verificare requisiti di ammissibilità sulla pagina del bando",
       "Verificare modalità e piattaforma di invio della domanda"
@@ -2203,7 +2203,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-14",
     "scadenza_testo": "Procedura a sportello; prossima finestra 14 dicembre 2026 (altre finestre: 15/03, 14/06, 14/10/2027)",
-    "giorni": 16,
+    "giorni": 7,
     "checklist": [
       "Verificare requisiti di ammissibilità sulla pagina del bando",
       "Verificare modalità e piattaforma di invio della domanda"
@@ -2235,7 +2235,7 @@
     "stato": "aperto",
     "scadenza": "2027-12-31",
     "scadenza_testo": "31 dic 2027",
-    "giorni": 398,
+    "giorni": 389,
     "checklist": [
       "Verificare requisiti di ammissibilità sulla pagina del bando",
       "Verificare modalità e piattaforma di invio della domanda"
@@ -2266,7 +2266,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-01",
     "scadenza_testo": "Scadenze bimestrali (1 gen, 1 mar, 1 mag, 1 lug, 1 set, 1 nov); prossima finestra 1 gennaio 2027",
-    "giorni": 34,
+    "giorni": 25,
     "checklist": [
       "Verificare requisiti di ammissibilità sulla pagina del bando",
       "Verificare modalità e piattaforma di invio della domanda"
@@ -2390,10 +2390,10 @@
     ],
     "beneficiari": "Comuni, Unioni di Comuni, Città Metropolitane, Province, Regioni.",
     "importo": "Plafond 50 milioni di euro; da 2 a 6 milioni di euro per ente secondo tipologia/dimensione.",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-05",
     "scadenza_testo": "Proroga al 5 dicembre 2026, ore 23:59 (scadenza originaria 30 settembre 2026)",
-    "giorni": 7,
+    "giorni": -2,
     "checklist": [
       "Delibera dell'ente",
       "Progetto di intervento sul bene culturale",
@@ -2410,7 +2410,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-03"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "anci-sport-missione-comune2026",
@@ -2423,10 +2423,10 @@
     ],
     "beneficiari": "Comuni, Unioni di Comuni, Comuni in forma associata, Città Metropolitane, Province, Regioni.",
     "importo": "Plafond 250 milioni di euro (42 milioni di contributi in conto interessi); da 2 a 6 milioni di euro per ente.",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-05",
     "scadenza_testo": "5 dic 2026",
-    "giorni": 7,
+    "giorni": -2,
     "checklist": [
       "Delibera dell'ente",
       "Progetto tecnico dell'impianto sportivo",
@@ -2443,7 +2443,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-10-12"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "anci-spazi-pubblici-under35-iv",
@@ -3114,7 +3114,7 @@
     "stato": "aperto",
     "scadenza": "2027-04-23",
     "scadenza_testo": "23 apr 2027",
-    "giorni": 146,
+    "giorni": 137,
     "checklist": [
       "Iscrizione RUNTS con sede in Lombardia",
       "Verifica soglia ricavi (piccole realtà)",
@@ -3836,7 +3836,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-31",
     "scadenza_testo": "31 dic 2026",
-    "giorni": 33,
+    "giorni": 24,
     "checklist": [
       "Verifica iscrizione RUNTS",
       "DURC regolare",
@@ -3870,7 +3870,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-01",
     "scadenza_testo": "ore 17 del 1 febbraio 2027 (prorogato dal 30/11/2026 con ampliamento platea, decreto n. 16226 del 25/11/2026)",
-    "giorni": 59,
+    "giorni": 56,
     "checklist": [
       "Verifica requisiti soggetto proponente",
       "Progetto di leva civica",
@@ -3902,7 +3902,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-15",
     "scadenza_testo": "15 dic 2026",
-    "giorni": 17,
+    "giorni": 8,
     "checklist": [
       "Verifica requisiti Pro Loco",
       "Progetto di attività sociale/culturale/comunitaria"
@@ -3934,7 +3934,7 @@
     "stato": "aperto",
     "scadenza": "2027-10-31",
     "scadenza_testo": "31 ott 2027",
-    "giorni": 337,
+    "giorni": 328,
     "checklist": [
       "Verifica requisiti soggetto proponente",
       "Progetto di leva civica volontaria"
@@ -3966,7 +3966,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-21",
     "scadenza_testo": "21 gen 2027",
-    "giorni": 54,
+    "giorni": 45,
     "checklist": [
       "Verifica requisiti soggetto proponente",
       "Progetto formativo/orientamento STEM"
@@ -4215,7 +4215,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-18",
     "scadenza_testo": "18 feb 2027",
-    "giorni": 82,
+    "giorni": 73,
     "checklist": [
       "Costituzione rete/partenariato",
       "Progetto territoriale 0-3 anni"
@@ -4247,7 +4247,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-09",
     "scadenza_testo": "09 dic 2026",
-    "giorni": 11,
+    "giorni": 2,
     "checklist": [
       "Progetto di accessibilità museale",
       "Piano di cofinanziamento 20%"
@@ -4455,7 +4455,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-16",
     "scadenza_testo": "16 dic 2026",
-    "giorni": 18,
+    "giorni": 9,
     "checklist": [],
     "note": "",
     "fonte": "Ricerca mirata PNRR/statale",
@@ -5095,7 +5095,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-18",
     "scadenza_testo": "18 dic 2026",
-    "giorni": 20,
+    "giorni": 11,
     "checklist": [
       "Proposta progettuale",
       "Biografia della figura proposta",
@@ -5196,7 +5196,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-21",
     "scadenza_testo": "21 gen 2027, ore 13:00",
-    "giorni": 54,
+    "giorni": 45,
     "checklist": [
       "Verifica forma giuridica del soggetto responsabile (privato no-profit, non associazione di categoria/sindacato)",
       "Costituzione partenariato con 3-8 soggetti incluse almeno 3 scuole",
@@ -5265,7 +5265,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-21",
     "scadenza_testo": "21/01/2027",
-    "giorni": 54,
+    "giorni": 45,
     "checklist": [
       "Verifica forma giuridica non profit costituita da almeno 2 anni",
       "Candidatura online su piattaforma Re@dy",
@@ -5327,7 +5327,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-07",
     "scadenza_testo": "07/12/2026",
-    "giorni": 9,
+    "giorni": 0,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -5468,7 +5468,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-15",
     "scadenza_testo": "15/02/2027",
-    "giorni": 79,
+    "giorni": 70,
     "checklist": [],
     "note": "",
     "fonte": "Portale Bandi Regione Basilicata (CeBas)",
@@ -5762,7 +5762,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-18",
     "scadenza_testo": "Candidature dalle ore 12:00 del 04/11/2026 alle ore 12:00 del 18/12/2026",
-    "giorni": 20,
+    "giorni": 11,
     "checklist": [],
     "note": "Individuato tramite ricerca mirata sui siti ministeriali il 21/10/2026. Partenariato minimo di 3 soggetti, anche enti pubblici: possibile ruolo di assistenza tecnica sia per il capofila ETS/ASD sia per un Comune partner. [Aggiornamento 28/11/2026] Confermato anche da CSV Salerno, CSV Napoli e CSV Cosenza (rilevanza anche per Campania/Calabria/Basilicata). Dettaglio beneficiari confermato dal testo integrale dell'avviso (sportesalute.eu/fabbrica.html).",
     "fonte": "Dipartimento Politiche Giovanili — Avvisi pubblici",
@@ -6458,7 +6458,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-09",
     "scadenza_testo": "09/12/2026 ore 12:00, invio esclusivo via PEC a ic-bsa@pec.cultura.gov.it",
-    "giorni": 11,
+    "giorni": 2,
     "checklist": [
       "Verifica requisiti ODV/APS",
       "Consultazione schema di convenzione (Allegato B)"
@@ -6556,7 +6556,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-27",
     "scadenza_testo": "27 gennaio 2027",
-    "giorni": 60,
+    "giorni": 51,
     "checklist": [],
     "note": "Individuato su Infobandi CSVnet. Tema molto specifico, poco compatibile col profilo tipico comuni/ETS generalisti.",
     "fonte": "Infobandi CSVnet",
@@ -6586,7 +6586,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-04",
     "scadenza_testo": "4 febbraio 2027",
-    "giorni": 68,
+    "giorni": 59,
     "checklist": [],
     "note": "Individuato su Infobandi CSVnet.",
     "fonte": "Infobandi CSVnet",
@@ -6615,7 +6615,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-24",
     "scadenza_testo": "24 febbraio 2027",
-    "giorni": 88,
+    "giorni": 79,
     "checklist": [],
     "note": "Individuato su Infobandi CSVnet.",
     "fonte": "Infobandi CSVnet",
@@ -6758,30 +6758,30 @@
     "id": "gse-cer-pnrr-piccolicomuni",
     "titolo": "Comunità Energetiche Rinnovabili (CER) — incentivo PNRR per Comuni fino a 5.000 abitanti",
     "ente": "GSE / MASE (PNRR Missione 2 Componente 2)",
-    "oggetto": "Contributo a fondo perduto (40%) più tariffa incentivante per la costituzione di Comunità Energetiche Rinnovabili nei Comuni sotto i 5.000 abitanti.",
+    "oggetto": "Contributo a fondo perduto in conto capitale (40%) più tariffa incentivante per la costituzione di Comunità Energetiche Rinnovabili o Gruppi di Autoconsumo. Risorse PNRR M2C2 Inv.1.2 rifinanziate nel 2026 (795,5 milioni € complessivi a livello nazionale per il nuovo ciclo).",
     "area_testo": "Nazionale",
     "regioni": [
       "Nazionale"
     ],
     "beneficiari": "Comuni <5.000 abitanti, aggregati in CER con cittadini/imprese/enti locali",
-    "importo": "Contributo 40% + tariffa incentivante (misura PNRR)",
+    "importo": "Risorse complessive 795,5 milioni € (programma 2026); contributo 40% in conto capitale, anticipo fino al 30%",
     "stato": "aperto",
     "scadenza": null,
     "scadenza_testo": "Stato esatto dello sportello 2026 non confermato con certezza (ultime notizie certe risalgono a proroghe 2025)",
     "giorni": null,
     "checklist": [],
-    "note": "Verificare direttamente su gse.it lo stato effettivo dello sportello 2026 prima di proporsi al cliente.",
+    "note": "Verificare direttamente su gse.it lo stato effettivo dello sportello 2026 e se la platea sia stata estesa oltre i comuni <5.000 abitanti (fonti di settore più recenti, maggio 2026, menzionano comuni fino a 50.000 abitanti).",
     "fonte": "GSE — Servizi per la PA",
     "link": "https://www.gse.it/servizi-per-te/pa",
     "tag": [
       "ambiente-sostenibilita",
       "efficientamento-energetico"
     ],
-    "punteggio": 2,
+    "punteggio": 3,
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Stato dello sportello 2026 non confermato con certezza; necessaria verifica diretta su gse.it.",
-    "aggiornato_il": "2026-11-07"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "mindisabilita-vitaeopportunita",
@@ -6953,7 +6953,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-11",
     "scadenza_testo": "11 dic 2026",
-    "giorni": 13,
+    "giorni": 4,
     "checklist": [
       "Verificare testo integrale per beneficiari ammissibili e modulistica"
     ],
@@ -7466,7 +7466,7 @@
     "stato": "aperto",
     "scadenza": "2027-12-31",
     "scadenza_testo": "Bando a sportello continuativo dal 01/01/2026 al 31/12/2027",
-    "giorni": 398,
+    "giorni": 389,
     "checklist": [
       "Aprire il dettaglio sul portale bandi.regione.piemonte.it per scadenza, importo e beneficiari precisi"
     ],
@@ -7528,7 +7528,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-20",
     "scadenza_testo": "20 gennaio 2027",
-    "giorni": 53,
+    "giorni": 44,
     "checklist": [
       "Consorzio di almeno 3 soggetti di 3 Paesi diversi; portale Funding & Tender"
     ],
@@ -7912,7 +7912,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Riguarda la Campania, partenariati multi-ente ETS+PA, fase di progettazione esecutiva assistita: ottimo fit.",
-    "giorni": 12,
+    "giorni": 3,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8011,7 +8011,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Territorialmente limitato alla Lombardia; incluso per completezza di monitoraggio.",
-    "giorni": 12,
+    "giorni": 3,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8104,7 +8104,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Fuori ambito territoriale per lo studio; incluso per completezza.",
-    "giorni": 20,
+    "giorni": 11,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8139,7 +8139,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "giorni": 306,
+    "giorni": 297,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8263,7 +8263,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Non è una nuova finestra di finanziamento, solo proroga amministrativa.",
-    "giorni": 31,
+    "giorni": 22,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8777,7 +8777,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "Bando riservato ai Comuni, appena pubblicato.",
-    "giorni": 11,
+    "giorni": 2,
     "aggiornato_il": "2026-11-05"
   },
   {
@@ -8846,7 +8846,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "ETS capofila richiesto, importo rilevante, HUB previsto proprio in provincia di Salerno: massima pertinenza.",
-    "giorni": 14,
+    "giorni": 11,
     "aggiornato_il": "2026-12-04"
   },
   {
@@ -8889,10 +8889,10 @@
     ],
     "beneficiari": "Comuni costieri e isolani della Regione Lazio",
     "importo": "Dotazione complessiva 2,6 milioni di euro (DGR 1031 del 29/10/2026)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-04",
     "scadenza_testo": "04/12/2026",
-    "giorni": 6,
+    "giorni": -3,
     "checklist": [
       "Verificare requisiti di ammissibilita e modulistica sul portale bandiavvisi.regione.lazio.it",
       "Delibera di giunta/consiglio comunale di adesione"
@@ -8908,7 +8908,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-07"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "campania-associazionismo-comunale2026",
@@ -8952,10 +8952,10 @@
     ],
     "beneficiari": "Organizzazioni non profit/ETS con iniziative già realizzate (premio a consuntivo, non progetti futuri)",
     "importo": "Non specificato nella scheda sintetica",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-04",
     "scadenza_testo": "04/12/2026",
-    "giorni": 6,
+    "giorni": -3,
     "checklist": [],
     "note": "Premio internazionale per attività già svolte, non per nuovi progetti da redigere.",
     "fonte": "Infobandi CSVnet",
@@ -8969,7 +8969,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Premio a iniziative già concluse, non un bando a progetto futuro: non richiede redazione di documentazione progettuale.",
-    "aggiornato_il": "2026-11-10"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "cn-unamanochisostiene2627",
@@ -8985,7 +8985,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-16",
     "scadenza_testo": "16/02/2027",
-    "giorni": 80,
+    "giorni": 71,
     "checklist": [],
     "note": "Distinto da fondcattolica-intrapresasociale2026 e da duemari-fondazionecattolica già tracciati (altri bandi della stessa fondazione).",
     "fonte": "Infobandi CSVnet",
@@ -9015,7 +9015,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-24",
     "scadenza_testo": "24/02/2027",
-    "giorni": 88,
+    "giorni": 79,
     "checklist": [],
     "note": "Meccanismo a cascata: il bando seleziona intermediari, non singoli progetti direttamente.",
     "fonte": "Infobandi CSVnet",
@@ -9044,7 +9044,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-04",
     "scadenza_testo": "04/03/2027",
-    "giorni": 96,
+    "giorni": 87,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -9072,7 +9072,7 @@
     "stato": "aperto",
     "scadenza": "2027-04-30",
     "scadenza_testo": "30/04/2027",
-    "giorni": 153,
+    "giorni": 144,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -9195,7 +9195,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-30",
     "scadenza_testo": "Candidatura su piattaforma ROL entro il 30 marzo 2027",
-    "giorni": 122,
+    "giorni": 113,
     "checklist": [
       "Verificare sede operativa in Piemonte e requisiti di esperienza quinquennale",
       "Candidatura su piattaforma ROL"
@@ -9268,7 +9268,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-18",
     "scadenza_testo": "18 dicembre 2026",
-    "giorni": 20,
+    "giorni": 11,
     "checklist": [
       "Verificare beneficiari ammessi e requisiti sul bando integrale"
     ],
@@ -9301,7 +9301,7 @@
     "stato": "aperto",
     "scadenza": "2027-04-05",
     "scadenza_testo": "5 aprile 2027",
-    "giorni": 128,
+    "giorni": 119,
     "checklist": [
       "Verificare beneficiari ammessi e requisiti sul bando integrale"
     ],
@@ -9334,7 +9334,7 @@
     "stato": "aperto",
     "scadenza": "2029-06-30",
     "scadenza_testo": "30 giugno 2029",
-    "giorni": 945,
+    "giorni": 936,
     "checklist": [
       "Verificare beneficiari ammessi e requisiti sul bando integrale"
     ],
@@ -9424,7 +9424,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-10",
     "scadenza_testo": "10/12/2026 ore 23:59",
-    "giorni": 12,
+    "giorni": 3,
     "checklist": [
       "Verificare requisiti di ammissibilità e modulistica sul portale bandiavvisi.regione.lazio.it",
       "Delibera di giunta/consiglio comunale di adesione"
@@ -9484,7 +9484,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-10",
     "scadenza_testo": "10 dicembre 2026 ore 12:00",
-    "giorni": 12,
+    "giorni": 3,
     "checklist": [
       "Candidatura online su piattaforma finanziamenti.progettiumanamente.it",
       "Progetto di durata 1-2 anni da realizzare in Italia",
@@ -9519,7 +9519,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-31",
     "scadenza_testo": "31 gennaio 2027 ore 16:00",
-    "giorni": 64,
+    "giorni": 55,
     "checklist": [
       "Domanda telematica su piattaforma DOS-Cultura (dos.cultura.gov.it)",
       "Firma digitale del legale rappresentante",
@@ -9552,7 +9552,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-31",
     "scadenza_testo": "31 dicembre 2026 (esame delle idee progettuali pervenute entro tale data)",
-    "giorni": 33,
+    "giorni": 24,
     "checklist": [
       "Form di contatto da inviare a cofinanziamento@fondorepubblicadigitale.it (I fase)",
       "Progettazione esecutiva su piattaforma Re@dy entro 30 giorni dall'accesso alla II fase",
@@ -9648,7 +9648,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-10",
     "scadenza_testo": "10/12/2026 ore 23:59",
-    "giorni": 12,
+    "giorni": 3,
     "checklist": [
       "Verificare elenco comuni interessati ai sensi della DGR Lazio n. 593/2026",
       "Progetto di opera pubblica di interesse locale",
@@ -9678,10 +9678,10 @@
     ],
     "beneficiari": "Comuni costieri e isolani della Regione Lazio.",
     "importo": "Non specificato nell'elenco avvisi",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-04",
     "scadenza_testo": "04/12/2026 ore 12:00",
-    "giorni": 6,
+    "giorni": -3,
     "checklist": [
       "Verificare elenco comuni costieri/isolani ammissibili",
       "Progetto di intervento per la difesa del litorale",
@@ -9698,7 +9698,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-19"
+    "aggiornato_il": "2026-12-07"
   },
   {
     "id": "lazio-gev-areenaturali",
@@ -9840,7 +9840,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-31",
     "scadenza_testo": "31 marzo 2027",
-    "giorni": 123,
+    "giorni": 114,
     "checklist": [
       "Manifestazione di interesse con ricognizione interventi di valorizzazione del paesaggio",
       "Verificare bando integrale su regione.toscana.it/bandi-aperti"
@@ -9872,7 +9872,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-29",
     "scadenza_testo": "29 gennaio 2027",
-    "giorni": 62,
+    "giorni": 53,
     "checklist": [],
     "note": "Successore del bando 2026 (valdese-8x1000-2026, chiuso il 30/01/2026); domande presentabili dal 7 gennaio 2027 tramite piattaforma Juno. [Aggiornamento 28/11/2026] CSV Cosenza presenta questo bando come riservato agli Ambiti Territoriali Sociali con scadenza 30/11/2026, in contrasto col testo ufficiale (beneficiari piu' ampi, scadenza 29/01/2027). Verificare idoneita' di ETS generalisti prima di proporsi.",
     "fonte": "Infobandi CSVnet",
@@ -9901,7 +9901,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-20",
     "scadenza_testo": "20 dicembre 2026 ore 23:59",
-    "giorni": 22,
+    "giorni": 13,
     "checklist": [
       "Domande a partire dal 21/11/2026"
     ],
@@ -9932,7 +9932,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-20",
     "scadenza_testo": "20 dicembre 2026 ore 23:59",
-    "giorni": 22,
+    "giorni": 13,
     "checklist": [
       "Modulo online sulla pagina dedicata al Premio, dal 5 ottobre al 20/12/2026 ore 23:59",
       "Allegare atto costitutivo o statuto e ultimo bilancio approvato",
@@ -9965,7 +9965,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-23",
     "scadenza_testo": "23 dicembre 2026 ore 17:00",
-    "giorni": 25,
+    "giorni": 16,
     "checklist": [
       "Modulo Google (https://forms.gle/q351Cf2oboa2UoXN8) entro il 23/12/2026 ore 17:00, in italiano",
       "Progetto deve iniziare il 1° febbraio 2027, durata massima 6 mesi",
@@ -9999,7 +9999,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-20",
     "scadenza_testo": "Candidature dal 3 al 20 dicembre 2026",
-    "giorni": 22,
+    "giorni": 13,
     "checklist": [
       "Essere una piccola ASD/SSD",
       "Presentare un progetto di inclusione sportiva per persone con disabilità"
@@ -10031,7 +10031,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-15",
     "scadenza_testo": "Dalle ore 00:00 del 1° dicembre 2026 alle ore 23:59 del 15 gennaio 2027, tramite piattaforma GLF-MOP, a pena di decadenza",
-    "giorni": 48,
+    "giorni": 39,
     "checklist": [
       "Verificare che l'ente non sia tra i beneficiari 2025-2026 inadempienti",
       "Generare CUP (max 3) tramite Sistema CUP DIPE",
@@ -10068,7 +10068,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-21",
     "scadenza_testo": "Dalle ore 16:00 del 18/11/2026 alle ore 12:00 del 21/12/2026, tramite Piattaforma Bandi",
-    "giorni": 23,
+    "giorni": 14,
     "checklist": [
       "Verificare di aver completato la Fase 2 del percorso RiGenerazioni",
       "Costituire partenariato con almeno 2 altri soggetti ammissibili",
@@ -10133,7 +10133,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-15",
     "scadenza_testo": "dalle 09:00 del 15/11/2026 alle 23:59 del 15/12/2026",
-    "giorni": 14,
+    "giorni": 8,
     "checklist": [
       "Verificare requisiti pregressi di accesso al FNSV",
       "Accedere a piattaforma DOS-Cultura"
@@ -10223,7 +10223,7 @@
     "stato": "aperto",
     "scadenza": "2027-12-31",
     "scadenza_testo": "31/12/2027",
-    "giorni": 398,
+    "giorni": 389,
     "checklist": [],
     "note": "Rivolto a operatori economici selezionati tramite gara, non a ODV/APS/Comuni direttamente.",
     "fonte": "Regione Lombardia - Bandi Terzo Settore e Volontariato",
@@ -10252,7 +10252,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-16",
     "scadenza_testo": "Apertura 30/11/2026 ore 08:00; scadenza 16/12/2026 ore 17:00",
-    "giorni": 18,
+    "giorni": 9,
     "checklist": [
       "Rendiconto delle spese sostenute",
       "Documentazione giustificativa dei contributi 2025"
@@ -10313,7 +10313,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-28",
     "scadenza_testo": "28/12/2026 ore 12:00, via PEC",
-    "giorni": 30,
+    "giorni": 21,
     "checklist": [
       "Costituzione da almeno 2 anni (Linea A)",
       "Iscrizione RUNTS/registro pertinente",
@@ -10348,7 +10348,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-10",
     "scadenza_testo": "Domande dalle 12:00 del 30/11/2026 alle 23:59 del 10/12/2026, piattaforma Re.Start",
-    "giorni": 12,
+    "giorni": 3,
     "checklist": [
       "Registrazione piattaforma Re.Start"
     ],
@@ -10407,7 +10407,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-15",
     "scadenza_testo": "15/12/2026, invio via PEC",
-    "giorni": 17,
+    "giorni": 8,
     "checklist": [
       "Iscrizione RUNTS",
       "PEC per invio"
@@ -10440,7 +10440,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-15",
     "scadenza_testo": "Dal 16/11/2026 entro il 15/12/2026, via PEC",
-    "giorni": 17,
+    "giorni": 8,
     "checklist": [
       "Iscrizione RUNTS alla data di pubblicazione",
       "Un solo ente per una sola proposta",
@@ -10476,7 +10476,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-28",
     "scadenza_testo": "Entro le 12:00 del 28/01/2027, tramite Portale Bandi DGCC (data di attivazione del portale da comunicare)",
-    "giorni": 61,
+    "giorni": 52,
     "checklist": [
       "Comune <25.000 abitanti",
       "Coinvolgere almeno un partner non profit (ETS/associazione)",
@@ -10510,7 +10510,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-16",
     "scadenza_testo": "Fase 1 (Servizio di Assistenza Tecnica): 16/03/2027; Fase 2: 01/10/2027",
-    "giorni": null,
+    "giorni": 99,
     "checklist": [
       "Partenariato tra Comune capoluogo ed enti privati non profit (ambientale + sociale)",
       "Candidatura Fase 1 per il Servizio di Assistenza Tecnica"
@@ -10543,7 +10543,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-28",
     "scadenza_testo": "28/12/2026 ore 12:00",
-    "giorni": 27,
+    "giorni": 21,
     "checklist": [
       "Domanda via PEC a bandi641@pec.scabec.it",
       "Formulari della linea prescelta (A1-A3 o B1-B3)",
@@ -10576,7 +10576,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-15",
     "scadenza_testo": "15/12/2026",
-    "giorni": 14,
+    "giorni": 8,
     "checklist": [
       "Manifestazione di interesse ETS singolo o in raggruppamento",
       "Proposta di co-progettazione per i servizi previsti dal PAL QPE"
@@ -10608,7 +10608,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-31",
     "scadenza_testo": "31/01/2027",
-    "giorni": null,
+    "giorni": 55,
     "checklist": [
       "Proposta progettuale coerente con L.R. 38/2002",
       "Documentazione sul partenariato e coinvolgimento scuole (premialità)"
@@ -10640,7 +10640,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-01",
     "scadenza_testo": "01/03/2027",
-    "giorni": null,
+    "giorni": 84,
     "checklist": [
       "Candidatura su piattaforma ROL",
       "Partenariato di 2-4 soggetti con capofila non pubblico/non ateneo"
@@ -10671,7 +10671,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-17",
     "scadenza_testo": "dal 02/12/2026 ore 08:00 al 17/12/2026 ore 12:00",
-    "giorni": 16,
+    "giorni": 10,
     "checklist": [],
     "note": "Dettagli completi (beneficiari, oggetto specifico) non estraibili dal portale CeBas in questo ciclo; verificare al prossimo passaggio.",
     "fonte": "Portale Bandi Regione Basilicata (CeBas)",
@@ -10727,7 +10727,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-11",
     "scadenza_testo": "dal 02/11/2026 al 11/12/2026",
-    "giorni": 10,
+    "giorni": 4,
     "checklist": [
       "Domanda su Portale Richieste On Line (ROL)",
       "Registrazione anagrafica con almeno 7 giorni di anticipo sulla scadenza"
@@ -10759,7 +10759,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-07",
     "scadenza_testo": "07/01/2027",
-    "giorni": null,
+    "giorni": 31,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10789,7 +10789,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-11",
     "scadenza_testo": "11/02/2027",
-    "giorni": null,
+    "giorni": 66,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10817,7 +10817,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-11",
     "scadenza_testo": "11/02/2027",
-    "giorni": null,
+    "giorni": 66,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10845,7 +10845,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-11",
     "scadenza_testo": "11/02/2027",
-    "giorni": null,
+    "giorni": 66,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10874,7 +10874,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-11",
     "scadenza_testo": "11/02/2027",
-    "giorni": null,
+    "giorni": 66,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10903,7 +10903,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-18",
     "scadenza_testo": "18/02/2027",
-    "giorni": null,
+    "giorni": 73,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10931,7 +10931,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-18",
     "scadenza_testo": "18/02/2027",
-    "giorni": null,
+    "giorni": 73,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10959,7 +10959,7 @@
     "stato": "aperto",
     "scadenza": "2027-02-18",
     "scadenza_testo": "18/02/2027",
-    "giorni": null,
+    "giorni": 73,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -10987,7 +10987,7 @@
     "stato": "aperto",
     "scadenza": "2027-03-02",
     "scadenza_testo": "02/03/2027",
-    "giorni": null,
+    "giorni": 85,
     "checklist": [],
     "note": "",
     "fonte": "Infobandi CSVnet",
@@ -11015,7 +11015,7 @@
     "stato": "aperto",
     "scadenza": "2027-04-01",
     "scadenza_testo": "01/04/2027",
-    "giorni": 118,
+    "giorni": 115,
     "checklist": [
       "Costituire partenariato tra istituzioni (Comuni/Ambiti) ed enti del Terzo Settore",
       "Progetto di Vita personalizzato e partecipato",
@@ -11051,7 +11051,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-11",
     "scadenza_testo": "entro il quindicesimo giorno dalla pubblicazione (avviso del 26/11/2026; termine stimato 11/12/2026, da verificare sull'avviso ufficiale ASL)",
-    "giorni": 7,
+    "giorni": 4,
     "checklist": [
       "Verificare forma giuridica ammessa (solo cooperative sociali tipo B o miste A/B)",
       "Modello A — domanda e dichiarazioni con documento del legale rappresentante",
@@ -11086,7 +11086,7 @@
     "stato": "aperto",
     "scadenza": "2026-12-17",
     "scadenza_testo": "17 dicembre 2026",
-    "giorni": 13,
+    "giorni": 10,
     "checklist": [
       "Costituire Ambito Territoriale Sociale con Comune capofila",
       "Individuare ETS iscritto RUNTS come partner di co-progettazione",
@@ -11121,7 +11121,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-28",
     "scadenza_testo": "28 gennaio 2027, ore 12:00",
-    "giorni": 55,
+    "giorni": 52,
     "checklist": [
       "Verificare popolazione comunale <25.000 abitanti (o costituire rete di comuni con capofila)",
       "Individuare partner non profit (ente pubblico, ETS RUNTS, o associazione/comitato)",
@@ -11159,7 +11159,7 @@
     "stato": "aperto",
     "scadenza": "2027-01-15",
     "scadenza_testo": "entro le ore 23:59:59 del 15/01/2027",
-    "giorni": 42,
+    "giorni": 39,
     "checklist": [
       "Verificare sede operativa in Campania",
       "Manifestazione di interesse (modulo allegato)",
@@ -11180,5 +11180,261 @@
     "pertinenza_bassa": false,
     "nota_pertinenza": "Ottima corrispondenza col profilo: Comuni, Province, Città Metropolitana, associazioni/società sportive e soggetti del Terzo Settore in Campania (territorio dello studio), contributi fino a 200.000€, documentazione articolata (manifestazione di interesse + domanda).",
     "aggiornato_il": "2026-12-04"
+  },
+  {
+    "id": "csvlom-detenuti-strutture-residenziali",
+    "titolo": "Bando strutture residenziali per detenuti adulti anche per il Terzo settore",
+    "ente": "Ministero della Giustizia",
+    "oggetto": "Istituzione di un elenco di strutture residenziali per l'accoglienza e il reinserimento sociale di detenuti adulti; enti pubblici, enti locali, enti del servizio sanitario ed ETS si iscrivono tramite manifestazione di interesse.",
+    "area_testo": "Giustizia riparativa, reinserimento sociale, housing",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Enti pubblici, enti locali, enti del servizio sanitario, ETS (iscritti RUNTS o Anagrafe Onlus)",
+    "importo": "Non indicato (elenco di accreditamento)",
+    "stato": "aperto",
+    "scadenza": "2026-12-30",
+    "scadenza_testo": "30 dicembre 2026",
+    "giorni": 23,
+    "checklist": [
+      "Atto costitutivo e statuto",
+      "Carta dei servizi",
+      "Iscrizione RUNTS (ove previsto)",
+      "Documentazione specifica per ogni struttura candidata"
+    ],
+    "note": "Segnalato anche da CSV Salerno. Ottimo caso per assistenza tecnico-amministrativa a un Comune o ETS gestore.",
+    "fonte": "CSV Lombardia / CSV Salerno",
+    "link": "https://www.giustizia.it/giustizia/it/mg_1_6_1.page?contentId=SCE1497399",
+    "tag": [
+      "giustizia-riparativa-reinserimento",
+      "inclusione-sociale",
+      "immobili-pubblici"
+    ],
+    "punteggio": 3,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "basilicata-retti-e-corretti",
+    "titolo": "Progetto regionale \"Retti e Corretti\" (azione AMA ES del Ministero della Giustizia)",
+    "ente": "Regione Basilicata",
+    "oggetto": "Avviso pubblico regionale nell'ambito dell'azione AMA ES del Ministero della Giustizia, per interventi di giustizia riparativa/reinserimento.",
+    "area_testo": "Giustizia riparativa",
+    "regioni": [
+      "Basilicata"
+    ],
+    "beneficiari": "Da verificare (possibile apertura a enti del Terzo Settore/ATS)",
+    "importo": "€ 529.277,39",
+    "stato": "aperto",
+    "scadenza": "2027-02-09",
+    "scadenza_testo": "09/02/2027 18:00",
+    "giorni": 64,
+    "checklist": [],
+    "note": "Data di inizio presentazione 11/12/2026.",
+    "fonte": "Portale Bandi Regione Basilicata (CeBas)",
+    "link": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-progetto-regionale-retti-e-corretti-a-valere-sullazione-ama-es-del-ministero-della-giustizia/",
+    "tag": [
+      "giustizia-riparativa-reinserimento"
+    ],
+    "punteggio": 2,
+    "ruolo": "Da verificare",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Ambito Basilicata; beneficiari non chiari, necessaria verifica del testo integrale.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "campania-reti-diffuse-comuni-ets",
+    "titolo": "Avviso Pubblico per il Rafforzamento delle Reti Diffuse tra Comuni ed Enti del Terzo Settore",
+    "ente": "Regione Campania",
+    "oggetto": "Finanziamento per il rafforzamento di reti stabili di collaborazione tra Comuni ed Enti del Terzo Settore, nell'ambito di politiche sociali/immigrazione/sicurezza e legalità.",
+    "area_testo": "Sicurezza, diritti e legalità / Politiche sociali / Immigrazione",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Reti/partenariati tra Comuni ed Enti del Terzo Settore",
+    "importo": "Non indicato",
+    "stato": "chiuso",
+    "scadenza": "2026-10-30",
+    "scadenza_testo": "Proposte entro le ore 16:00 del 30 ottobre 2026",
+    "giorni": -38,
+    "checklist": [],
+    "note": "Corrispondenza quasi perfetta col profilo (Comuni+ETS); bando chiuso, monitorare prossima edizione.",
+    "fonte": "Regione Campania - Notizie ed Avvisi",
+    "link": "https://www.regione.campania.it/regione-informa/notizie-reti-diffuse-comuni-ets",
+    "tag": [
+      "terzo-settore-generico",
+      "inclusione-sociale",
+      "immigrazione-integrazione"
+    ],
+    "punteggio": 3,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": true,
+    "nota_pertinenza": "Tema perfettamente in target ma bando chiuso; segnalato per monitoraggio futuro.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "mic-capitale-europea-cultura-2033",
+    "titolo": "Candidatura Capitale europea della Cultura 2033 (Italia)",
+    "ente": "Ministero della Cultura — Dipartimento Attività Culturali",
+    "oggetto": "Selezione della città italiana che sarà Capitale europea della Cultura 2033. Richiede un progetto culturale di respiro europeo.",
+    "area_testo": "Nazionale",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Città/Comuni italiani interessati al titolo",
+    "importo": "Premio Melina Mercouri (UE) di 1,5 milioni di euro alla città vincitrice",
+    "stato": "aperto",
+    "scadenza": "2027-12-10",
+    "scadenza_testo": "Incontro informativo 9/2/2027; comunicazione intenzione entro 10/11/2027; candidatura definitiva entro 10/12/2027",
+    "giorni": 368,
+    "checklist": [
+      "Partecipazione incontro informativo 9/2/2027",
+      "Comunicazione di intenzione entro 10/11/2027",
+      "Dossier di candidatura definitivo entro 10/12/2027"
+    ],
+    "note": "Scadenza a lungo termine, percorso di preparazione pluriennale.",
+    "fonte": "MiC — Avvisi",
+    "link": "https://cultura.gov.it/comunicato/avviso-pubblico-candidature-capitale-europea-cultura-2033",
+    "tag": [
+      "musica-cultura",
+      "rigenerazione-urbana",
+      "turismo-eventi",
+      "europa-creativa"
+    ],
+    "punteggio": 3,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Rilevante per Comuni medio-grandi con ambizioni di candidatura culturale europea.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "sportsalute-rigenerazioni-fase3",
+    "titolo": "RiGenerazioni – Avviso Pubblico Fase 3",
+    "ente": "Sport e Salute S.p.A. / Dipartimento Politiche Giovanili e SCU",
+    "oggetto": "Finanziamento di progetti esecutivi di comunità a traino giovanile (14-35 anni) per prevenire e contrastare il disagio giovanile. Partenariato di almeno 3 soggetti tra ETS RUNTS, soggetti pubblici (comuni inclusi) e ASD/SSD.",
+    "area_testo": "Nazionale",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Capofila già ammesso Fase 1/2; partner ETS RUNTS, enti pubblici (comuni), ASD/SSD",
+    "importo": "Dotazione 25.000.000 €; contributo per progetto 150.000–250.000 €",
+    "stato": "aperto",
+    "scadenza": "2026-12-21",
+    "scadenza_testo": "dalle ore 16:00 del 18/11/2026 alle ore 12:00 del 21/12/2026",
+    "giorni": 14,
+    "checklist": [
+      "Verificare ammissione Fase 1/2 del capofila",
+      "Accordo di partenariato digitale",
+      "Piano finanziario con polizza fideiussoria"
+    ],
+    "note": "Comuni/ETS possono entrare come partner e necessitano di supporto tecnico-amministrativo.",
+    "fonte": "Sport e Salute — Bandi e Avvisi",
+    "link": "https://www.sportesalute.eu/images/rigenerazioni/RiGenerazioni_Avviso_Pubblico_Fase_3.pdf",
+    "tag": [
+      "giovani",
+      "terzo-settore-generico",
+      "sport",
+      "inclusione-sociale"
+    ],
+    "punteggio": 4,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Capofila deve essere già ammesso in Fase 1; comuni/ETS possono entrare come partner.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "anci-sai-nuovi-progetti-2026",
+    "titolo": "Nuovi progetti SAI (Sistema Accoglienza e Integrazione) – proroga al 10 dicembre",
+    "ente": "Ministero dell'Interno (tramite ANCI/Cittalia)",
+    "oggetto": "Proroga al 10/12/2026 ore 18:00 del termine per presentare domande di finanziamento di nuovi progetti SAI per l'accoglienza e integrazione di richiedenti/titolari di protezione internazionale e minori stranieri non accompagnati.",
+    "area_testo": "Nazionale",
+    "regioni": [
+      "Nazionale"
+    ],
+    "beneficiari": "Enti locali (Comuni), tipicamente in rete con Enti del Terzo Settore come soggetti attuatori",
+    "importo": "Finanziamento ministeriale a progetto (variabile)",
+    "stato": "aperto",
+    "scadenza": "2026-12-10",
+    "scadenza_testo": "prorogato alle ore 18:00 del 10 dicembre 2026",
+    "giorni": 3,
+    "checklist": [
+      "Progetto SAI (Ordinari/MSNA/DM-DS)",
+      "Accordo con ente attuatore ETS",
+      "Domanda su piattaforma ministeriale"
+    ],
+    "note": "Scadenza molto ravvicinata; utile soprattutto per monitorare i prossimi avvisi SAI periodici.",
+    "fonte": "ANCI (www.anci.it)",
+    "link": "https://www.anci.it/nuovi-progetti-sai-prorogato-al-10-dicembre-il-termine-per-presentare-le-domande-di-finanziamento/",
+    "tag": [
+      "immigrazione-integrazione",
+      "inclusione-sociale"
+    ],
+    "punteggio": 3,
+    "ruolo": "Assistenza RUP/supporto tecnico-amministrativo",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Scadenza molto ravvicinata: segnalato soprattutto per monitorare i prossimi avvisi SAI periodici.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "fcsalernitana-avvisi-locali-co-progettazione",
+    "titolo": "Avvisi Pubblici n.1/24 e n.1/25 – Co-progettazione per comunità e giovani",
+    "ente": "Fondazione della Comunità Salernitana ETS",
+    "oggetto": "Co-progettazione di iniziative per adolescenti, giovani e comunità delle aree interne della provincia di Salerno: culture/identità locali, cura di anziani/caregiver, tutela patrimonio storico-artistico, inclusione sociale.",
+    "area_testo": "Provincia di Salerno (aree interne)",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Associazioni ed enti locali (Comuni) della provincia di Salerno",
+    "importo": "Non indicato (11 progetti finanziati ed. 1/24, 13 nella 1/25)",
+    "stato": "chiuso",
+    "scadenza": null,
+    "scadenza_testo": "Edizioni 2024 e 2025 già concluse; nessuna nuova edizione aperta",
+    "giorni": null,
+    "checklist": [],
+    "note": "Fonte locale a Salerno molto pertinente: raccomandato monitorare periodicamente una nuova edizione 2026/2027.",
+    "fonte": "Fondazione della Comunità Salernitana ETS",
+    "link": "https://www.fondazionecomunitasalernitana.it/wpnew/avvisopubblico-1-25/",
+    "tag": [
+      "terzo-settore-generico",
+      "famiglia",
+      "poverta-marginalita"
+    ],
+    "punteggio": 3,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Nessuna edizione attualmente aperta: valore di monitoraggio per quando verrà ripubblicato un nuovo avviso.",
+    "aggiornato_il": "2026-12-07"
+  },
+  {
+    "id": "carisal-nessun-bando-aperto",
+    "titolo": "Fondazione Carisal – Bandi Tematici (nessun bando attualmente aperto)",
+    "ente": "Fondazione Carisal (Salerno)",
+    "oggetto": "La pagina elenca bandi storici, tutti chiusi. L'ultimo, 'SUDdiVISIONI 2026' (progetti contro disuguaglianze, inclusione, innovazione territoriale), è scaduto il 5 luglio 2026 con 18 progetti ammessi.",
+    "area_testo": "Comune e provincia di Salerno",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Enti non profit costituiti da almeno 12 mesi, operanti a Salerno città o provincia",
+    "importo": "Ultimo bando: 333.000€ totali, contributo 15-30.000€/progetto",
+    "stato": "chiuso",
+    "scadenza": "2026-07-05",
+    "scadenza_testo": "ultimo bando (SUDdiVISIONI) scaduto il 5 luglio 2026",
+    "giorni": -155,
+    "checklist": [],
+    "note": "Fonte molto pertinente per localizzazione (Salerno/provincia) e importi interessanti: raccomandato monitorare la prossima edizione.",
+    "fonte": "Fondazione Carisal (Bandi tematici)",
+    "link": "https://www.fondazionecarisal.it/bandi-tematici/",
+    "tag": [
+      "terzo-settore-generico",
+      "poverta-marginalita",
+      "inclusione-sociale"
+    ],
+    "punteggio": 3,
+    "ruolo": "Redazione documentazione per conto dell'ente",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "Nessun bando attualmente aperto: segnalato per alta pertinenza geografica e valore di monitoraggio futuro.",
+    "aggiornato_il": "2026-12-07"
   }
 ]
