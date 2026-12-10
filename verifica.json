@@ -1,63 +1,76 @@
 {
-  "ultima_verifica": "2026-12-07T10:36:27+00:00",
+  "ultima_verifica": "2026-12-10T09:30:00+00:00",
   "fonti_saltate": [
     {
       "fonte": "Portale Bandi DGCC (MiC)",
-      "motivo": "Login wall SPID/CIE confermato anche in questo ciclo, sia via fetch statico (robots.txt) sia via browser integrato (redirect anomalo verso altro sito durante il tentativo); irraggiungibile come nei cicli precedenti."
+      "motivo": "Login wall SPID/CIE confermato anche in questo ciclo (redirect a /it/auth/login/, solo opzioni SPID/CIE, nessun contenuto pubblico)."
     }
   ],
   "nuovi": [
     {
-      "id": "csvlom-detenuti-strutture-residenziali",
-      "dal": "2026-12-07"
+      "id": "toscana-smartoscana-datalake-entilocali2026",
+      "dal": "2026-12-10"
     },
     {
-      "id": "basilicata-retti-e-corretti",
-      "dal": "2026-12-07"
+      "id": "toscana-tutelanatura-biodiversita2027",
+      "dal": "2026-12-10"
     },
     {
-      "id": "campania-reti-diffuse-comuni-ets",
-      "dal": "2026-12-07"
+      "id": "carilucca-cult2027",
+      "dal": "2026-12-10"
     },
     {
-      "id": "mic-capitale-europea-cultura-2033",
-      "dal": "2026-12-07"
+      "id": "carilucca-bam2027",
+      "dal": "2026-12-10"
     },
     {
-      "id": "anci-sai-nuovi-progetti-2026",
-      "dal": "2026-12-07"
+      "id": "carilucca-fuoriiltalento2027",
+      "dal": "2026-12-10"
     },
     {
-      "id": "fcsalernitana-avvisi-locali-co-progettazione",
-      "dal": "2026-12-07"
+      "id": "carilucca-scenadiffusa2027",
+      "dal": "2026-12-10"
     },
     {
-      "id": "carisal-nessun-bando-aperto",
-      "dal": "2026-12-07"
+      "id": "basilicata-patrocinio-oneroso-q1-2027",
+      "dal": "2026-12-10"
+    },
+    {
+      "id": "toscana-palestina-cooperazione2026",
+      "dal": "2026-12-10"
     }
   ],
-  "riaperti_per_proroga": [],
-  "chiusi": [
-    {
-      "id": "cultura-missione-comune2026",
-      "dal": "2026-12-07"
-    },
-    {
-      "id": "anci-sport-missione-comune2026",
-      "dal": "2026-12-07"
-    },
+  "riaperti_per_proroga": [
     {
       "id": "lazio-litorale-erosione-costiera2026",
-      "dal": "2026-12-07"
-    },
-    {
-      "id": "cn-eraseindifference2026",
-      "dal": "2026-12-07"
+      "dal": "2026-12-10"
     },
     {
       "id": "lazio-litorale-comunicostieri",
-      "dal": "2026-12-07"
+      "dal": "2026-12-10"
     }
   ],
-  "note_ciclo": "Terzo ciclo del task unificato (ogni 3 giorni; precedente scansione 04/12/2026). SEZIONE A eseguita per intero tramite 6 ricerche parallele che hanno coperto tutte le 43 fonti di fonti.json (6 principali + 37 aggiuntive) piu' una ricerca web nazionale dedicata PNRR/statale e il sito ANCI. Infobandi CSVnet scansionato integralmente (5/5 pagine, 44 bandi letti); quasi tutti risultavano gia' tracciati (confermando la solidita' del monitoraggio storico), con alcune new entry genuinamente nuove. Usato il browser integrato per le fonti note per il caricamento via JavaScript (Fondazione Cariplo, Regione Lazio/LazioEuropa, Regione Campania, Sviluppo Campania, Ministero dell'Interno/DAIT, Scelgo il Servizio Civile, MASE), con successo in tutti i casi tranne il Portale Bandi DGCC (login wall confermato). Individuati 7 bandi/fonti genuinamente nuovi dopo un accurato controllo duplicati (sia per link sia per similarita' di titolo, che ha permesso di scartare una ventina di falsi 'nuovi' gia' tracciati con URL diverso, es. Fabbrica Spazi Civici, Una mano a chi sostiene, Fondo progettazione enti locali 2027, Volontariato e Territorio Lombardia, CER PNRR comuni): csvlom-detenuti-strutture-residenziali (elenco nazionale strutture per reinserimento detenuti, segnalato anche da CSV Salerno), basilicata-retti-e-corretti (giustizia riparativa Basilicata), campania-reti-diffuse-comuni-ets (Comuni+ETS Campania, gia' chiuso ma ad alta pertinenza tematica, da monitorare per il 2027), mic-capitale-europea-cultura-2033 (candidatura Comuni, orizzonte pluriennale), anci-sai-nuovi-progetti-2026 (accoglienza/integrazione, Comuni+ETS, scadenza 10/12/2026), fcsalernitana-avvisi-locali-co-progettazione e carisal-nessun-bando-aperto (entrambe fonti locali di Salerno, nessuna edizione attualmente aperta ma segnalate per alta pertinenza geografica e valore di monitoraggio futuro). Aggiornato il record gse-cer-pnrr-piccolicomuni con dati piu' recenti sulla dotazione 2026 (795,5 mln euro) emersi da una fonte indipendente. Corretti 5 bandi rimasti erroneamente 'aperto' nonostante scadenza passata (04-05/12/2026): cultura-missione-comune2026, anci-sport-missione-comune2026, lazio-litorale-erosione-costiera2026, cn-eraseindifference2026, lazio-litorale-comunicostieri. Ricalcolato il campo 'giorni' per tutti gli 88 bandi aperti con scadenza la cui distanza da oggi era cambiata rispetto all'ultimo ciclo (il campo non si ricalcola lato client, va mantenuto sincronizzato manualmente ad ogni ciclo). SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 9 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C eseguita in questo ciclo (dovuta: ultima_manutenzione_vocabolario 23/11/2026, 14 giorni) — vedi commit dedicato per il dettaglio. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 07/12/2026): cn-naveitalia-preselezione scade oggi stesso (verificare urgentemente lo stato reale); seguono mic-icbsa-volontariatoaps, cariplo-musei-accessibilita, basilicata-libri-testo-comuni-2026-27 (09/12), cn-beniconfiscati26, cds-beniconfiscati2026, lom-fuoriclasse2026, lazio-termovalorizzazione-comuni(2026/senza suffisso), allianz-umanamente-callforideas2026, cciaanapoli-sportello-comuni2026 (10/12), insieme ad anci-sai-nuovi-progetti-2026 (nuovo, 10/12) e cn-allianz-umanamente-2026 (gia' tracciato, 10/12); elenco completo con dettaglio su sito e dashboard. Oggi e' lunedi': vedi sintesi settimanale in chat. CORREZIONE: individuato e risolto un id duplicato (sportsalute-rigenerazioni-fase3) tra un record gia tracciato dal 28/11/2026 e una nuova rilevazione dello stesso avviso in questo ciclo; mantenuto il record originale, riconfermato con aggiornato_il odierno."
+  "chiusi": [
+    {
+      "id": "cn-naveitalia-preselezione",
+      "dal": "2026-12-10"
+    },
+    {
+      "id": "basilicata-libri-testo-comuni-2026-27",
+      "dal": "2026-12-10"
+    },
+    {
+      "id": "cariplo-musei-accessibilita",
+      "dal": "2026-12-10"
+    },
+    {
+      "id": "mic-icbsa-volontariatoaps",
+      "dal": "2026-12-10"
+    },
+    {
+      "id": "campania-associazionismo-comunale2026",
+      "dal": "2026-12-10"
+    }
+  ],
+  "note_ciclo": "Quarto ciclo del task unificato (ogni 3 giorni; precedente scansione 07/12/2026). SEZIONE A eseguita per intero tramite 6 ricerche parallele che hanno coperto tutte le 43 fonti di fonti.json (6 principali + 37 aggiuntive) piu' una ricerca web nazionale dedicata PNRR/statale. Infobandi CSVnet scansionato integralmente (5/5 pagine, 43 bandi letti, tutti gia' tracciati). Usato il browser integrato/Chrome per le fonti note per rendering JavaScript o anti-bot (Fondazione Cariplo, Regione Lazio/bandiavvisi, Regione Campania, MASE x2, Ministero dell'Interno/DAIT, Scelgo il Servizio Civile, Regione Piemonte, Regione Basilicata, Regione Sicilia, Regione Emilia-Romagna), con successo in tutti i casi tranne il Portale Bandi DGCC (login wall confermato). Individuati 8 bandi genuinamente nuovi dopo controllo duplicati sull'indice _tmp_bandi_index.tsv (prevalentemente Toscana e Fondazione Carilucca, grazie all'apertura di un nuovo ciclo annuale 'Cultura 2027'): toscana-smartoscana-datalake-entilocali2026 e toscana-tutelanatura-biodiversita2027 (Regione Toscana, alta pertinenza, Comuni beneficiari diretti), carilucca-cult2027/bam2027/fuoriiltalento2027/scenadiffusa2027 (nuovo ciclo 'Cultura 2027' di Fondazione Carilucca, scad. 20/01/2027), basilicata-patrocinio-oneroso-q1-2027 (nuova edizione trimestrale ricorrente), toscana-palestina-cooperazione2026 (bassa pertinenza/tempi stretti, scad. 17/12/2026). Esclusi dal tracciamento perche' non rispondenti alla definizione di bando di investimento/finanziamento o con beneficiari strutturalmente incompatibili (forma giuridica): CGN Carta Giovani Nazionale (adesione senza contributi), Sport a Scuola/Tutor (posizioni individuali), Invitalia strumenti PA permanenti, Fondazione Minoprio (gia' chiuso), Fondazione Banco di Napoli Avviso Straordinario 2026 (chiuso, duplicato di SUDdiVISIONI), Lazio Fondo anziani vittime truffe e Albo organizzazioni donne (non sono bandi a bando), Basilicata Commissario Liquidatore (incarico individuale), Piemonte Buono Servizi Lavoro/Sponsorizzazioni tecniche/Mappatura insediativa (strumenti non di finanziamento). Chiusi 5 bandi per scadenza passata non ancora aggiornata: cn-naveitalia-preselezione (-3gg), basilicata-libri-testo-comuni-2026-27 (-1gg), cariplo-musei-accessibilita (-1gg), mic-icbsa-volontariatoaps (-1gg), campania-associazionismo-comunale2026 (scadenza 20/11/2026 rilevata solo ora, record precedente senza scadenza esplicita). Riaperti/prorogati 2 bandi Lazio gia' tracciati come chiusi al 04/12/2026 (lazio-litorale-erosione-costiera2026 e il suo duplicato lazio-litorale-comunicostieri): nuova scadenza 16/12/2026 ore 10:00 per DGR 1031/29-10-2026 — questi due id restano duplicati dello stesso avviso, da valutare un consolidamento in un prossimo ciclo. Corretto il campo beneficiari di basilicata-legamiverdi: risulta rivolto a 'Impresa', forma giuridica incompatibile col profilo — mantenuto per completezza vista la scadenza imminente (17/12/2026) ma pertinenza bassa confermata. Segnalata per verifica manuale futura (dati insufficienti in questo ciclo, non aggiunta all'indice): Regione Siciliana avviso 27/2025 PR FSE+ 'INSIEME' (minori a rischio, scadenza nominale 2040, beneficiari non specificati nel testo disponibile) e Fondazione di Sardegna 'FAQ Bandi 2027.pdf' (nuovo ciclo annunciato, PDF non apribile come testo in questo ciclo). Ricalcolato il campo 'giorni' per tutti i bandi aperti con scadenza la cui distanza da oggi era cambiata rispetto all'ultimo ciclo (87 record aggiornati; il campo non si ricalcola lato client, va mantenuto sincronizzato manualmente ad ogni ciclo). SEZIONE B saltata: ultima_ricerca_fonti 28/11/2026, 12 giorni (soglia 14gg non raggiunta, prossima idonea dal 12/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 07/12/2026, 3 giorni (soglia 14gg non raggiunta, prossima idonea dal 21/12/2026). Tutti i tag usati per i bandi nuovi (pa-digitale, ambiente-sostenibilita, musica-cultura, terzo-settore-generico, diritti-umani-pace, cooperazione-internazionale) erano gia' presenti in SYNONYMS/MACRO_LABELS, nessuna modifica a index.html necessaria. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 10/12/2026): diversi bandi scadono OGGI STESSO (cciaanapoli-sportello-comuni2026 ore 23:59, cn-beniconfiscati26, cds-beniconfiscati2026, allianz-umanamente-callforideas2026, lazio-termovalorizzazione-comuni e duplicato lazio-termovalorizzazione-comuni2026, lom-fuoriclasse2026, anci-sai-nuovi-progetti-2026); domani 11/12 (aslnapoli1-albocogestori-ptripais, carilucca-fuoriluogo2027-territoriinscena, emilia-disabilita-uditiva-2027-29); entro una settimana (cn-zmina 14/12, cosenza-coprogettazione-ets-palqpe e cosenza-coprogettazione-pal-qpe2026 15/12, duemari-regionecalabria-iniziative2026 15/12, lombardia-proloco 15/12, mic-fnsv2027-progettispeciali 15/12, toscana-palestina-cooperazione2026 nuovo 17/12, basilicata-legamiverdi 17/12, lazio-litorale-erosione-costiera2026/comunicostieri riaperti 16/12, fabbrica-spazicivici-gioventu2026 18/12, csp-ia-economiasociale 18/12); elenco completo con dettaglio su sito e dashboard. Oggi non e' lunedi' (giovedi'): nessuna sintesi settimanale dedicata, solo riga breve sulle variazioni."
 }
