@@ -388,6 +388,24 @@
       "regione": "Marche",
       "note": "Pagina 'Opportunita' dedicata, 8-10 bandi pubblicati nel 2026 (Forza al non profit, Fondo di prossimita per ETS, Comunita inclusive, Comunita educante e cittadinanza attiva, Anziani protagonisti, Salute di prossimita, Alta Formazione, Abitare la montagna, Giovani famiglie e salute mentale). Beneficiari confermati nel bando 'Comunita inclusive': Enti del Terzo Settore iscritti al RUNTS, cooperative sociali, imprese sociali, soggetti privati senza scopo di lucro del territorio. Tutti i bandi censiti al 28/11/2026 hanno scadenze 2026 gia' passate (ultime giugno-luglio) ma il flusso di pubblicazione e' fitto e continuo nell'anno.",
       "data_integrazione": "2026-11-28"
+    },
+    {
+      "id": "fondazionecarit-bandi",
+      "nome": "Fondazione Cassa di Risparmio di Terni e Narni (Fondazione Carit) - Bandi in corso",
+      "url": "https://fondazionecarit.it/bandi-in-corso",
+      "categoria": "fondazione-bancaria-terzo-settore",
+      "regione": "Umbria",
+      "note": "Validata il 13/12/2026 (SEZIONE B, rotazione Umbria): fondazione bancaria con bandi ricorrenti numerati (es. Bando 9/2026 sostegno attivita annuale associazioni/enti ecclesiastici, Bando Welfare 2026, Call for Proposal 2026 restauro beni storico-artistici) e un bando specifico per i 19 Comuni del territorio (Eventi Natalizi 2026). Pagina home non mostra le scadenze: verificare nelle singole schede bando ad ogni ciclo. Sezione \"Bandi scaduti\" separata su /bandi-scaduti.",
+      "data_integrazione": "2026-12-13"
+    },
+    {
+      "id": "trento-bando-volontariato",
+      "nome": "Provincia Autonoma di Trento - Bando contributi attivita di interesse generale enti di volontariato",
+      "url": "https://www.provincia.tn.it/Servizi/Bando-contributi-attivita-di-interesse-generale-enti-di-volontariato",
+      "categoria": "ente-regionale",
+      "regione": "Trentino-Alto Adige",
+      "note": "Validata il 13/12/2026 (SEZIONE B, rotazione Trentino-Alto Adige): bando provinciale (DGP n. 1394 dell'11/09/2026, prenotazione di spesa 1.497.000 euro) per ODV, APS e altri enti a prevalenza di volontariato iscritti all'elenco provinciale. Finestre ricorrenti (I finestra 16/09-16/10/2026 per le classi a/b/c; II finestra 16/09-16/10/2027 solo classe c). URL stabile ma contenuto legato al bando 2026-2028: verificare ad ogni ciclo se sostituito da una nuova edizione.",
+      "data_integrazione": "2026-12-13"
     }
   ],
   "rotazione_regioni": {
@@ -413,11 +431,11 @@
       "Valle d'Aosta",
       "Veneto"
     ],
-    "prossimo_indice": 16,
-    "ultima_regione_controllata": "Toscana",
-    "ultima_esecuzione": "2026-11-19"
+    "prossimo_indice": 19,
+    "ultima_regione_controllata": "Valle d'Aosta",
+    "ultima_esecuzione": "2026-12-13"
   },
-  "ultima_ricerca_fonti": "2026-11-28",
+  "ultima_ricerca_fonti": "2026-12-13",
   "ultima_manutenzione_vocabolario": "2026-12-07",
   "fonti_da_verificare_manualmente": [
     {
