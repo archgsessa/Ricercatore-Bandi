@@ -1,59 +1,41 @@
 {
-  "ultima_verifica": "2026-12-19T07:57:00+00:00",
+  "ultima_verifica": "2026-12-22T08:05:00+01:00",
   "fonti_saltate": [
     {
       "fonte": "Portale Bandi DGCC (MiC)",
       "motivo": "Login wall SPID/CIE confermato nei cicli precedenti (non riverificato in questo ciclo, invariato)."
+    },
+    {
+      "fonte": "MASE — Comuni: progetti di efficientamento energetico (comuni-progetti-di-efficientamento-energetico-e-sviluppo-territoriale) e MASE — Bandi e Avvisi",
+      "motivo": "Fetch statico in errore (client_error) in questo ciclo; non riverificato via browser per limiti di tempo. Ultima verifica browser 13/11/2026 non aveva rilevato novita'."
+    },
+    {
+      "fonte": "bandiavvisi.regione.lazio.it",
+      "motivo": "Fetch statico ha restituito solo i metadati della pagina (contenuto caricato via JavaScript), non riverificato via browser in questo ciclo per limiti di tempo."
+    },
+    {
+      "fonte": "Regione Campania — filtro Sport e politiche giovanili (tematica_news=504)",
+      "motivo": "Nessuna notizia associata al filtro nella prima pagina (1252 risultati/126 pagine totali); non esplorabile per intero in questo ciclo."
     }
   ],
   "nuovi": [
     {
-      "id": "campania-piccolicomuni-turismo2027",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "piemonte-beniconfiscati-lr142007-2026-27",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "cariplo-naturecalling2027",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "cariplo-ancorainballo-brescia",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "csvnapoli-volontariatowork2027",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "fondazioneterzopilastro-sportellosolidarieta",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "opentechnologyfund-internetfreedom",
-      "dal": "2026-12-19"
-    },
-    {
-      "id": "pollinationproject-grant-everyday",
-      "dal": "2026-12-19"
+      "id": "fondazionebanconapoli-avviso1-2026",
+      "dal": "2026-12-22"
     }
   ],
-  "riaperti_per_proroga": [],
-  "chiusi": [
-    { "id": "aics-ghana-costadavorio-agroecologia", "dal": "2026-12-19" },
-    { "id": "dpo-italiadelledonne3", "dal": "2026-12-19" },
-    { "id": "fabbrica-spazicivici-gioventu2026", "dal": "2026-12-19" },
-    { "id": "unicredit-semidibene-milano2026", "dal": "2026-12-19" },
-    { "id": "regcampania-amaes-partenariati2026", "dal": "2026-12-19" },
-    { "id": "lazio-litorale-erosione-costiera2026", "dal": "2026-12-19" },
-    { "id": "csp-ia-economiasociale", "dal": "2026-12-19" },
-    { "id": "lazio-litorale-comunicostieri", "dal": "2026-12-19" },
-    { "id": "lazio-rendicontazione-musei-ecomusei2025", "dal": "2026-12-19" },
-    { "id": "basilicata-legamiverdi", "dal": "2026-12-19" },
-    { "id": "calabria-centripolivalenti-asd", "dal": "2026-12-19" },
-    { "id": "toscana-palestina-cooperazione2026", "dal": "2026-12-19" }
+  "riaperti_per_proroga": [
+    {
+      "id": "piemonte-protezionecivile-oovv-2026",
+      "dal": "2026-12-22",
+      "motivo": "Disservizio piattaforma Moon il 19/12/2026: il bando e' stato riaperto fino alle 23:59 del 22/12/2026 (scadenza originaria 20/12/2026)."
+    }
   ],
-  "note_ciclo": "Settimo ciclo del task unificato (ogni 3 giorni; precedente scansione 16/12/2026; oggi venerdi' 19/12/2026, nessuna sintesi settimanale dedicata - non e' lunedi'). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 41 bandi letti, tutti gia' tracciati salvo 3 bandi internazionali a bassa pertinenza aggiunti ora - Fondazione Terzo Pilastro, Open Technology Fund, Pollination Project). Scansionate inoltre tramite fetch statico e navigazione browser: Fondazione con il Sud (invariata, ferma al 21/07/2026), CSV Lombardia, Sviluppo Campania, Fondazione Carit (Bando 9/2026 ancora solo in calendario, bassa confidenza invariata), CSV Salerno (nessuna novita' oltre a bandi gia' tracciati), Fondazione Banco di Napoli (sportello permanente invariato, nessun nuovo avviso annuale individuato), Fondazione Comunita' Salernitana (nessun Avviso 1/26 pubblicato), CSV Napoli (individuato il nuovo Volontari@work 2027), Camera di Commercio Napoli (Bando Comuni 2026 confermato chiuso al 10/12, Bando Associazionismo 2026 chiuso), Regione Campania - Notizie (filtro Associazioni e terzo settore: individuato il nuovo avviso 'Sostegno ai piccoli Comuni a rilevanza turistica', Linea 6 Fondo investimenti Ministero Turismo, 54 Comuni <5.000 ab. PSNAI, scad. 12/01/2027 - alta pertinenza), Regione Lombardia bandi terzo settore (pagina 1/14, nessuna novita' rilevata), Fondazione Cariplo (individuati 2 nuovi bandi: 'Nature Calling' II edizione scad. 03/03/2027, e 'Ancora in ballo - edizione Brescia' scad. 05/03/2027), Regione Lazio - bandiavvisi.regione.lazio.it (ultimi 6 avvisi per data apertura tutti non pertinenti: concessioni demanio idrico e rendicontazione biblioteche), Regione Toscana bandi aperti (prima pagina di 148 risultati, nessuna novita' oltre a bandi gia' tracciati), Regione Piemonte portale bandi (filtro Terzo Settore/Aperto: individuato nuovo bando 'Recupero beni confiscati L.R. 14/2007' 2026-2027, finestra 16-21/12/2026, SCADENZA IMMINENTE), Regione Emilia-Romagna bandi welfare (nessun bando con finestra di domanda ancora aperta), Regione Sicilia portale bandi (fetch statico mostra ancora solo appalti/gare, limite noto invariato), MiC bandi e concorsi, Politiche Giovanili avvisi, Sport e Salute bandi-e-avvisi, Ministero Turismo enti territoriali, GSE servizi PA (nessuna novita' pertinente). Ricerca web mirata per Fondazione CDP: confermato bando 'Ecosistemi Culturali' IV edizione gia' tracciato (testo integrale e scadenza non ancora pubblicati, nessun aggiornamento). Individuati e aggiunti 8 bandi/segnalazioni nuovi (vedi 'nuovi'); di questi, il piu' rilevante e' il bando piemontese sui beni confiscati con scadenza il 21/12/2026 (2 giorni), seguito dal bando Regione Campania piccoli comuni turistici (scad. 12/01/2027, alta pertinenza) e dai due bandi Fondazione Cariplo. I restanti 4 nuovi (Volontari@work, Terzo Pilastro, Open Technology Fund, Pollination Project) sono a bassa pertinenza/priorita' ma inclusi per trasparenza come da policy di non scarto silenzioso. Chiusi per scadenza passata senza proroga reperita (tutti scaduti tra il 16 e il 18/12/2026, verificati in questo ciclo): aics-ghana-costadavorio-agroecologia, dpo-italiadelledonne3, fabbrica-spazicivici-gioventu2026, unicredit-semidibene-milano2026, regcampania-amaes-partenariati2026, lazio-litorale-erosione-costiera2026, csp-ia-economiasociale, lazio-litorale-comunicostieri, lazio-rendicontazione-musei-ecomusei2025, basilicata-legamiverdi, calabria-centripolivalenti-asd, toscana-palestina-cooperazione2026. Nessuna proroga individuata in questo ciclo. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 19/12/2026): 20/12 cn-edufinindex-donnechecontano, lom-changethegame-sportinclusivo, piemonte-protezionecivile-oovv-2026; 21/12 sportsalute-rigenerazioni-fase3 e NUOVO piemonte-beniconfiscati-lr142007-2026-27 (scadenza ore 12:00); 23/12 cn-naturadiprossimita; 28/12 campania-scabec-valorizzazioneculturale2026, campania-valorizzazione-culturale-territori2026; 29/12 veneto-proroga-sismica-edilizia-pubblica. SEZIONE B saltata: ultima_ricerca_fonti 13/12/2026, 6 giorni (soglia 14gg non raggiunta, prossima idonea dal 27/12/2026). SEZIONE C saltata: ultima_manutenzione_vocabolario 07/12/2026, 12 giorni (soglia 14gg non raggiunta, prossima idonea dal 21/12/2026)."
+  "chiusi": [
+    { "id": "piemonte-beniconfiscati-lr142007-2026-27", "dal": "2026-12-22" },
+    { "id": "sportsalute-rigenerazioni-fase3", "dal": "2026-12-22" },
+    { "id": "cn-edufinindex-donnechecontano", "dal": "2026-12-22" },
+    { "id": "lom-changethegame-sportinclusivo", "dal": "2026-12-22" }
+  ],
+  "note_ciclo": "Ottavo ciclo del task unificato (ogni 3 giorni; precedente scansione 19/12/2026; oggi martedi' 22/12/2026, non e' lunedi' - nessuna sintesi settimanale dedicata). SEZIONE A eseguita per intero: Infobandi CSVnet scansionato integralmente (5/5 pagine, 41 bandi letti, tutti gia' tracciati - nessun bando nuovo da questa fonte in questo ciclo). Verificate nel dettaglio le scadenze critiche ereditate dal ciclo precedente: piemonte-protezionecivile-oovv-2026 risultava scaduto il 20/12 ma e' stato RIAPERTO fino al 22/12 ore 23:59 per un disservizio della piattaforma Moon del 19/12 (aggiornata scadenza e mantenuto aperto); piemonte-beniconfiscati-lr142007-2026-27 confermato chiuso (scadenza 21/12 ore 12:00, nessuna proroga); sportsalute-rigenerazioni-fase3 confermato chiuso (stessa scadenza, pagina ufficiale lo conferma); cn-edufinindex-donnechecontano chiuso (non piu' presente tra i 41 bandi attivi di Infobandi CSVnet); lom-changethegame-sportinclusivo chiuso (scadenza passata, nessuna proroga reperita). Scansionate inoltre: Fondazione con il Sud (invariata), CSV Lombardia (nessuna novita' oltre a bandi gia' tracciati: Destinazione Autonomia, Leva civica Senior gia' censiti), Sviluppo Campania (nessun bando pertinente), professionearchitetto.it/concorsi (nessun bando di assistenza tecnica, solo concorsi di progettazione/call accademiche esclusi dal perimetro), Fondazione Cariplo (confermati 6 bandi attivi gia' tracciati; individuato e SCARTATO 'ERDERA Joint Transnational Call 2027' per incompatibilita' di forma giuridica dei beneficiari, riservato a organizzazioni di ricerca scientifica, fuori dal profilo comuni/ETS/associazioni), CSV Salerno (nessuna novita' pertinente: l'unico nuovo elemento 'Formazione e futuro digitale in Campania' e' un corso privato di un ente di formazione, non un bando, scartato), MiC avvisi (nessun bando aperto rilevante oltre a quelli gia' censiti, solo assegnazioni/pubblicazioni di esito), Ministero Turismo enti territoriali (pagina senza scadenze esplicite, nessuna novita' rispetto al censito), Regione Toscana bandi aperti (prima pagina di 149 risultati: i due bandi per enti locali individuati - Art Bonus Comuni e Tutela natura/biodiversita - gia' tracciati), Fondazione Carisal (confermato nessun bando attivo, invariato), CSV Napoli (individuato Territori di Mutualita' - gia' tracciato; Albo Co-gestori ASL Napoli 1 gia' tracciato e chiuso). TROVATO E AGGIUNTO 1 nuovo bando: Fondazione Banco di Napoli 'Avviso n. 1/2026' (primo avviso attivita' erogative 2026, settori assistenza/beneficenza/volontariato ed educazione/istruzione/formazione, piattaforma CHAIROS attiva dal 16/12/2026, scadenza non ancora pubblicata — da verificare nel prossimo ciclo), sostituisce il precedente Avviso n.2/2025 ormai chiuso. Ricerca web mirata Fondazione CDP: nessun bando nuovo oltre a 'Ecosistemi Culturali' IV edizione e 'A Scuola per il Futuro' 2026 (quarta edizione, gia' censita), gia' tracciati. Ricerca web PNRR/statali: nessun nuovo bando azionabile individuato oltre ai programmi gia' censiti (Risorse in Comune, Agenda PA digitale). Fonti non riverificabili in questo ciclo per limiti di tempo/blocchi tecnici: vedi 'fonti_saltate'. ALERT SCADENZE CRITICHE (<=10 giorni da oggi 22/12/2026): 22/12 (oggi, ore 23:59) piemonte-protezionecivile-oovv-2026 RIAPERTO; 23/12 cn-naturadiprossimita; 28/12 campania-scabec-valorizzazioneculturale2026 e campania-valorizzazione-culturale-territori2026; 29/12 veneto-proroga-sismica-edilizia-pubblica; 30/12 csvlom-detenuti-strutture-residenziali, duemari-regionecalabria-iniziative2026, toscana-biotrituratori2026; 31/12 cn-fondobeneficenza-isp, cn-incentivi-disabilita-under35, cn-inclusionedigitale, cn-utilitasociale-direttrici, frd-inclusionedigitale-cofinanziamento2026; 01/01/2027 cn-internetfreedom (bassa pertinenza). SEZIONE B saltata: ultima_ricerca_fonti 13/12/2026, 9 giorni (soglia 14gg non raggiunta, prossima idonea dal 27/12/2026). SEZIONE C eseguita in questo ciclo: ultima_manutenzione_vocabolario 07/12/2026, 15 giorni (soglia 14gg raggiunta)."
 }

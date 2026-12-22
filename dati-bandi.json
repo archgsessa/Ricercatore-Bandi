@@ -3880,7 +3880,8 @@
     "fonte": "Regione Lombardia — Bandi Terzo Settore e Volontariato",
     "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/terzo-settore-volontariato/leva-civica-lombarda-senior-RLJ12026053845",
     "tag": [
-      "terzo-settore-generico"
+      "terzo-settore-generico",
+      "servizio-civile"
     ],
     "punteggio": 3,
     "ruolo": "redazione_documentazione",
@@ -3944,7 +3945,8 @@
     "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/terzo-settore-volontariato/avviso-leva-civica-lombarda-volontaria-destinazione-futuro-palestra-civica-cittadinanza-attiva-rafforzamento-competenze-professionalit-giovani-generazioni-RLD12025048223",
     "tag": [
       "giovani",
-      "terzo-settore-generico"
+      "terzo-settore-generico",
+      "servizio-civile"
     ],
     "punteggio": 2,
     "ruolo": "redazione_documentazione",
@@ -9899,9 +9901,9 @@
     "beneficiari": "Associazioni di volontariato di protezione civile iscritte all'elenco territoriale regionale; gruppi comunali/intercomunali di protezione civile per il tramite degli enti locali di appartenenza",
     "importo": "Fino a 20.000€ per asse (max 80% del preventivo di spesa)",
     "stato": "aperto",
-    "scadenza": "2026-12-20",
-    "scadenza_testo": "20 dicembre 2026 ore 23:59",
-    "giorni": 4,
+    "scadenza": "2026-12-22",
+    "scadenza_testo": "22/12/2026 ore 23:59 (riaperto: a causa di un disservizio della piattaforma Moon il 19/12/2026, il bando e' stato riaperto fino alle 23:59 del 22/12/2026; scadenza originaria 20/12/2026)",
+    "giorni": 0,
     "checklist": [
       "Domande a partire dal 21/11/2026"
     ],
@@ -9916,7 +9918,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-11-23"
+    "aggiornato_il": "2026-12-22"
   },
   {
     "id": "cn-edufinindex-donnechecontano",
@@ -9929,7 +9931,7 @@
     ],
     "beneficiari": "Fondazioni senza scopo di lucro (anche non RUNTS), ETS iscritti RUNTS incluse cooperative sociali A/B, cooperative sociali iscritte all'albo regionale, associazioni regolarmente costituite (anche non RUNTS), con sede legale in Italia.",
     "importo": "Montepremi complessivo 15.000 € — 1 premio assoluto da 5.000 € + fino a 4 menzioni speciali da 2.500 € ciascuna (cumulabili)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-20",
     "scadenza_testo": "20 dicembre 2026 ore 23:59",
     "giorni": 4,
@@ -9949,7 +9951,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Premio a concorso con montepremi esiguo (15.000€) e domanda semplice (form + statuto + bilancio): bassa pertinenza per assistenza tecnica a pagamento.",
-    "aggiornato_il": "2026-11-25"
+    "aggiornato_il": "2026-12-22"
   },
   {
     "id": "cn-naturadiprossimita",
@@ -9996,7 +9998,7 @@
     ],
     "beneficiari": "Piccole ASD/SSD (associazioni/società sportive dilettantistiche)",
     "importo": "Consulenza gratuita (non è previsto un contributo economico diretto)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-20",
     "scadenza_testo": "Candidature dal 3 al 20 dicembre 2026",
     "giorni": 4,
@@ -10015,7 +10017,7 @@
     "ruolo": "da_verificare",
     "pertinenza_bassa": true,
     "nota_pertinenza": "Non eroga contributo economico ma consulenza gratuita; rivolto esclusivamente a piccole ASD/SSD, target molto ristretto rispetto al profilo tipico dello studio.",
-    "aggiornato_il": "2026-11-28"
+    "aggiornato_il": "2026-12-22"
   },
   {
     "id": "interno-fondoprogettazione-entilocali-2027",
@@ -10065,7 +10067,7 @@
     ],
     "beneficiari": "ETS (associazioni/fondazioni RUNTS) capofila, in partenariato con altri ETS, Enti Pubblici o ASD/SSD RASD, che abbiano completato la Fase 2 del percorso RiGenerazioni",
     "importo": "Non indicato nella pagina (verificare avviso PDF)",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-21",
     "scadenza_testo": "Dalle ore 16:00 del 18/11/2026 alle ore 12:00 del 21/12/2026, tramite Piattaforma Bandi",
     "giorni": 5,
@@ -10087,7 +10089,7 @@
     "ruolo": "redazione_documentazione",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-12-07"
+    "aggiornato_il": "2026-12-22"
   },
   {
     "id": "mase-climatecitycontract-programma",
@@ -10201,7 +10203,8 @@
     "fonte": "Regione Lombardia - Bandi Terzo Settore e Volontariato",
     "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/terzo-settore-volontariato/gestione-volontari-leva-civica-lombarda-volontaria-attuazione-d-g-r-xii-1288-13-11-2023-RLJ12024039984",
     "tag": [
-      "volontariato"
+      "volontariato",
+      "servizio-civile"
     ],
     "punteggio": 1,
     "ruolo": "da_verificare",
@@ -11722,7 +11725,8 @@
     "fonte": "Regione Toscana — Bandi aperti",
     "link": "https://www.regione.toscana.it/it/-/bando-biotrituratori-elettrici-2026",
     "tag": [
-      "ambiente-sostenibilita"
+      "ambiente-sostenibilita",
+      "rifiuti-raccolta-differenziata"
     ],
     "punteggio": 1,
     "ruolo": "da_verificare",
@@ -11875,7 +11879,7 @@
     ],
     "beneficiari": "Comuni assegnatari di beni immobili confiscati alla criminalita' organizzata (anche con assegnazione in corso, se conclusa entro 90 giorni dalla domanda), Unioni di Comuni, ed Enti del Terzo settore assegnatari di beni ex art. 48 c.3 lett. c-bis d.lgs. 159/2011 (solo per le spese di parte corrente).",
     "importo": "1.242.809,11 EUR totali (989.145,21 investimento riservato a comuni/unioni; 213.663,90 parte corrente; 40.000 parte corrente riservata a ETS). Contributo 70% (90% comuni <5.000 ab.) investimenti, tetto 100.000 EUR; 50% (70% comuni <5.000 ab.) spese correnti, tetto 30.000 EUR (maggiorazione non applicabile agli ETS).",
-    "stato": "aperto",
+    "stato": "chiuso",
     "scadenza": "2026-12-21",
     "scadenza_testo": "dal 16/12/2026 ore 10:00 al 21/12/2026 ore 12:00",
     "giorni": 2,
@@ -11896,7 +11900,7 @@
     "ruolo": "assistenza_rup",
     "pertinenza_bassa": false,
     "nota_pertinenza": "",
-    "aggiornato_il": "2026-12-19"
+    "aggiornato_il": "2026-12-22"
   },
   {
     "id": "cariplo-naturecalling2027",
@@ -12080,5 +12084,40 @@
     "pertinenza_bassa": true,
     "nota_pertinenza": "Micro-grant per individui/iniziative informali, non per comuni o ETS strutturati.",
     "aggiornato_il": "2026-12-19"
+  },
+  {
+    "id": "fondazionebanconapoli-avviso1-2026",
+    "titolo": "Avviso n. 1/2026 — Primo avviso pubblico per le attività erogative 2026",
+    "ente": "Fondazione Banco di Napoli",
+    "oggetto": "Manifestazione di interesse per progetti nei settori assistenza/beneficenza/volontariato ed educazione/istruzione/formazione, nell'ambito delle attività erogative 2026 della Fondazione.",
+    "area_testo": "Campania (prevalentemente provincia di Napoli e territori di competenza della Fondazione)",
+    "regioni": [
+      "Campania"
+    ],
+    "beneficiari": "Enti del terzo settore e organizzazioni non profit operanti nei settori assistenza/beneficenza/volontariato ed educazione/istruzione/formazione (requisiti specifici da verificare nel testo integrale dell'avviso).",
+    "importo": "Non specificato nella pagina pubblica — verificare nel testo dell'avviso",
+    "stato": "aperto",
+    "scadenza": null,
+    "scadenza_testo": "Domande esclusivamente telematiche su piattaforma CHAIROS, attiva dalle ore 17:00 del 16/12/2026; termine di chiusura non ancora indicato nella pagina pubblica al momento della rilevazione — verificare nel testo scaricabile dell'avviso o nel prossimo ciclo.",
+    "giorni": null,
+    "checklist": [
+      "Scaricare e leggere il testo integrale dell'avviso per requisiti di accesso, massimali e scadenza esatta",
+      "Verificare se il Comune o l'ente capofila rientra tra i soggetti destinatari ammessi",
+      "Registrarsi sulla piattaforma CHAIROS per la presentazione telematica"
+    ],
+    "note": "Nuovo avviso individuato il 22/12/2026 sostituendo il precedente 'Avviso n.2/2025' (ormai chiuso) nella pagina Contributi a sportello della Fondazione. Gli uffici della Fondazione non forniscono assistenza dal 23/12/2026 al 6/01/2027.",
+    "fonte": "Fondazione Banco di Napoli",
+    "link": "https://www.fondazionebanconapoli.it/avviso-n-1-2026/",
+    "tag": [
+      "terzo-settore-generico",
+      "poverta-marginalita",
+      "istruzione-formazione",
+      "volontariato"
+    ],
+    "punteggio": 3,
+    "ruolo": "redazione_documentazione",
+    "pertinenza_bassa": false,
+    "nota_pertinenza": "",
+    "aggiornato_il": "2026-12-22"
   }
 ]
